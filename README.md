@@ -19,8 +19,8 @@ Proyek menggunakan dua file CSV yang diekspor dari sheet **`data_contoh`** pada 
 
 | File | Isi |
 |---|---|
-| `data_ds_terisi_18-22_v4_data_contoh.csv` | Data mahasiswa angkatan 2018–2022 (511 baris, 28 kolom) |
-| `data_ds_terisi_23-26_v4_data_contoh.csv` | Data mahasiswa angkatan 2023–2026 (363 baris, 28 kolom) |
+| `data_ds_terisi_18-22_v4.csv` | Data mahasiswa angkatan 2018–2022 (511 baris, 28 kolom) |
+| `data_ds_terisi_23-26_v4.csv` | Data mahasiswa angkatan 2023–2026 (363 baris, 28 kolom) |
 
 Kedua file CSV tersebut kemudian digabungkan menjadi satu dataset di dalam notebook. Sheet `petunjuk` dan `catatan_asumsi` dari workbook Excel tidak disertakan dalam CSV karena notebook menggunakan data pada sheet `data_contoh`.
 
@@ -164,8 +164,8 @@ Prediksi merupakan keluaran model dan bukan keputusan akademik. Hasilnya perlu d
 ```text
 project/
 ├── TOPIK_2_PREDIKSI_LULUS_TEPAT_WAKTU_DATA_SCIENCE_KELOMPOK_6.ipynb
-├── data_ds_terisi_18-22_v4_data_contoh.csv
-├── data_ds_terisi_23-26_v4_data_contoh.csv
+├── data_ds_terisi_18-22_v4.csv
+├── data_ds_terisi_23-26_v4.csv
 └── README.md
 ```
 
