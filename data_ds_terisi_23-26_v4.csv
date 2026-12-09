@@ -1,0 +1,364 @@
+﻿NIM;Nama;pembimbing_akademik;angkatan;jenis_kelamin;asal_daerah;jalur_masuk;golongan_ukt;status_akhir;status_sem1;status_sem2;status_sem3;status_sem4;ips_sem1;ips_sem2;ips_sem3;ips_sem4;ipk_sem4;sks_kumulatif_sem4;nilai_algoritma_pemrograman;nilai_teknologi_informasi;nilai_basis_data;nilai_pemrograman_dasar;nilai_kecerdasan_buatan;nilai_pemrograman_berorientasi_objek;nilai_pembelajaran_mesin;nilai_struktur_data;jml_mk_mengulang
+E1E123001;ANDI MARWAH RAMADHANI;Dr. Ir. Muhammad Ihsan Sarita, M.Kom.;2023;P;Kab. Kolaka Utara;SMM;UKT-4;LULUS;aktif;aktif;aktif;aktif;3,83;3,68;3,64;3,75;3,72;91;86,8;85,6;84,1;83,5;84,8;76,8;82,0;84,2;0
+E1E123002;Cindy Rahmayanti;Dr. Ir. Muhammad Ihsan Sarita, M.Kom.;2023;P;Kab. Buton Tengah;SMM;UKT-2;LULUS;aktif;aktif;aktif;aktif;3,93;3,98;4,00;3,74;3,91;91;85,3;90,6;94,7;92,3;91,5;89,5;86,7;83,1;0
+E1E123003;ELISA WULAN SARI;Dr. Ir. Muhammad Ihsan Sarita, M.Kom.;2023;P;Kab. Kolaka Utara;SNBP;UKT-2;LULUS;aktif;aktif;aktif;aktif;3,87;3,83;3,91;3,83;3,86;91;80,0;88,1;86,0;91,4;86,1;94,3;84,4;92,5;0
+E1E123004;Indah Lestari;Dr. Ir. Muhammad Ihsan Sarita, M.Kom.;2023;P;Kab. Bombana;SNBT;UKT-3;LULUS;aktif;aktif;aktif;aktif;3,52;3,23;3,12;3,54;3,35;91;72,3;71,6;71,4;71,8;73,1;68,2;79,4;70,8;0
+E1E123005;JENY FAJARWATI;Dr. Ir. Muhammad Ihsan Sarita, M.Kom.;2023;P;Kab. Wakatobi;SNBT;UKT-2;LULUS;aktif;aktif;aktif;aktif;3,58;3,63;3,71;3,73;3,66;91;84,8;84,8;70,1;88,6;76,0;83,0;85,2;83,5;0
+E1E123006;JULIYANA HERMAN;Isnawaty, S.Si., MT.;2023;P;Kab. Kolaka Utara;SNBT;UKT-1;LULUS;aktif;aktif;aktif;aktif;3,76;3,21;3,50;3,32;3,44;91;84,3;80,7;77,9;81,7;82,1;79,7;68,9;70,2;0
+E1E123007;MUHAMMAD ADITYA AKBAR SAPUTRA;Isnawaty, S.Si., MT.;2023;L;Kota Baubau;SMM;UKT-7;LULUS;aktif;aktif;aktif;aktif;3,49;3,34;3,55;3,54;3,48;91;79,2;80,4;82,3;90,8;87,1;81,9;84,7;87,4;0
+E1E123008;Muhammad Ain Fitrah Pati Geeo;Isnawaty, S.Si., MT.;2023;L;Kab. Konawe Selatan;SMM;UKT-4;LULUS;aktif;aktif;aktif;aktif;3,44;3,51;3,51;3,41;3,47;91;79,2;86,7;77,5;83,2;84,5;76,2;82,0;85,5;0
+E1E123009;MUHAMMAD AL FARIZI RAMADHAN;Isnawaty, S.Si., MT.;2023;L;Kab. Konawe Selatan;SNBP;UKT-3;LULUS;aktif;aktif;aktif;aktif;3,74;3,86;3,79;3,78;3,80;91;78,0;84,1;89,3;93,5;91,5;81,7;90,8;90,6;0
+E1E123010;MUHAMMAD TAQWA TAJUDDIN;Isnawaty, S.Si., MT.;2023;L;Kab. Bombana;SNBT;UKT-4;TIDAK;aktif;aktif;aktif;aktif;1,56;1,26;1,64;1,27;1,65;62;59,5;55,9;67,9;56,1;58,8;63,9;52,8;53,0;7
+E1E123011;Najwatul Hijriyah. HR;Jumadil Nangi, S.Kom., M.Kom.;2023;P;Kab. Buton Tengah;SNBT;UKT-6;LULUS;aktif;aktif;aktif;aktif;3,90;4,00;3,88;4,00;3,94;91;92,7;91,0;94,3;92,5;94,1;71,8;93,3;91,7;0
+E1E123012;Nirmala;Jumadil Nangi, S.Kom., M.Kom.;2023;P;Kab. Kolaka Utara;SNBT;UKT-4;LULUS;aktif;aktif;aktif;aktif;3,72;3,86;3,80;3,65;3,76;91;76,1;90,3;89,8;88,8;88,7;75,5;85,7;77,1;0
+E1E123013;NIRNA DEWI RESKYA NINGSI ARIF;Jumadil Nangi, S.Kom., M.Kom.;2023;P;Kab. Buton;SNBT;UKT-5;LULUS;aktif;aktif;aktif;aktif;3,68;3,96;4,00;3,88;3,89;91;78,4;91,5;87,6;92,5;88,6;88,5;85,3;85,0;0
+E1E123014;NUR AULIA SOLIHA;Jumadil Nangi, S.Kom., M.Kom.;2023;P;Kota Kendari;SMM;UKT-4;LULUS;aktif;aktif;aktif;aktif;3,76;3,30;3,11;3,39;3,37;91;89,7;75,8;72,3;82,4;76,3;66,4;67,2;76,3;0
+E1E123015;Nur Azizah;Jumadil Nangi, S.Kom., M.Kom.;2023;P;Kab. Buton Utara;SNBP;UKT-3;LULUS;aktif;aktif;aktif;aktif;3,54;3,23;3,51;3,44;3,42;91;78,7;90,5;80,3;83,4;81,4;75,6;78,0;74,2;0
+E1E123016;RAMLIA RAMADANI SUDIN;Statiswaty, ST., MM.Si.;2023;P;Kota Kendari;SNBT;UKT-1;LULUS;aktif;aktif;aktif;aktif;3,90;3,90;3,89;3,96;3,91;91;92,5;86,5;90,4;94,1;92,5;92,9;89,8;91,9;0
+E1E123017;SITI AISYAH;Muh. Yamin, ST., M.Eng.;2023;P;Kab. Buton;SMM;UKT-7;TIDAK;aktif;aktif;aktif;aktif;3,28;3,26;3,21;3,29;3,26;91;61,1;79,9;85,1;72,8;79,3;73,7;89,6;74,1;0
+E1E123018;SYUK RINA BTE AMIRUDIN;La Ode Muhammad Bahtiar Aksara, S.T., M.T.;2023;P;Kab. Kolaka Utara;SMM;UKT-4;LULUS;aktif;aktif;aktif;aktif;3,66;3,50;3,25;3,35;3,43;91;81,8;83,6;86,3;87,4;72,0;69,5;76,8;78,3;0
+E1E123019;UCOK MARULLI MATONDANG;Muh. Yamin, ST., M.Eng.;2023;L;Kab. Buton Utara;SNBT;UKT-3;LULUS;aktif;aktif;aktif;aktif;3,49;3,32;3,68;3,60;3,52;91;84,7;85,0;89,3;85,0;85,1;88,0;73,2;90,8;0
+E1E123020;WA ODE CANTIKA NURHAJRATUL USWAH;Sutardi, S.Kom., M.T;2023;P;Kab. Konawe;SNBT;UKT-5;TIDAK;aktif;aktif;aktif;cuti;3,46;3,30;3,34;;3,36;68;71,4;80,1;76,4;68,9;69,9;78,5;;;0
+E1E123021;WA ODE SHASHA RAISYA HANI;Statiswaty, ST., MM.Si.;2023;P;Kab. Buton Selatan;SNBP;UKT-4;LULUS;aktif;aktif;aktif;aktif;3,30;3,33;3,59;3,27;3,38;91;60,5;70,7;65,9;70,3;89,9;81,5;65,9;57,2;0
+E1E123022;WINDA APRILIA;Statiswaty, ST., MM.Si.;2023;P;Kab. Kolaka;SNBP;UKT-3;LULUS;aktif;aktif;aktif;aktif;3,24;3,19;3,21;2,92;3,14;91;63,1;79,3;86,9;70,9;74,7;78,1;68,1;70,9;0
+E1E123023;ADI SETIAWAN;Statiswaty, ST., MM.Si.;2023;L;Kab. Bombana;SNBP;UKT-2;LULUS;aktif;aktif;aktif;aktif;3,68;3,70;3,60;3,50;3,62;91;83,5;80,0;92,2;88,2;80,1;82,7;79,4;90,2;0
+E1E123024;AHMAD DAFFA' ELHAKIM;Isnawaty, S.Si., MT.;2023;L;Kab. Bombana;SNBP;UKT-4;LULUS;aktif;aktif;aktif;aktif;3,47;3,39;3,64;3,22;3,43;91;76,0;83,3;74,7;86,4;84,8;86,7;72,9;77,6;0
+E1E123025;Ahmad Fuady Ashobar;Statiswaty, ST., MM.Si.;2023;L;Kab. Konawe Selatan;SNBT;UKT-7;LULUS;aktif;aktif;aktif;aktif;2,96;2,32;2,71;2,67;2,76;88;58,9;82,5;63,8;78,8;65,1;68,9;54,0;57,3;2
+E1E123026;ALIF ALFAJRI;Asa Hari Wibowo;2023;L;Kab. Buton Selatan;SNBP;UKT-1;TIDAK;aktif;aktif;aktif;aktif;2,57;2,24;2,62;2,69;2,67;91;56,0;66,8;71,6;65,3;64,1;58,7;57,5;61,7;3
+E1E123027;Arilma Marchino Rombe Matandung;Asa Hari Wibowo;2023;P;Kota Baubau;SNBT;UKT-5;LULUS;aktif;aktif;aktif;aktif;3,78;3,69;3,55;3,66;3,66;91;80,1;79,5;70,6;76,7;79,6;84,1;85,4;90,5;0
+E1E123028;Dani Ahmad Fauzi;Asa Hari Wibowo;2023;L;Kab. Buton Utara;SNBP;UKT-3;TIDAK;cuti;aktif;aktif;aktif;;2,62;2,89;2,27;2,60;68;;;82,9;73,3;65,3;74,4;76,0;73,3;0
+E1E123029;DEGUS SATYA MUDANA;Asa Hari Wibowo;2023;L;Kab. Konawe Utara;SNBT;UKT-7;TIDAK;aktif;cuti;aktif;aktif;1,91;;1,52;2,03;1,86;52;57,4;56,4;;;34,4;57,8;61,4;50,2;2
+E1E123030;Fadil Prayadika;Asa Hari Wibowo;2023;L;Kota Baubau;SNBT;UKT-4;LULUS;aktif;aktif;aktif;aktif;3,62;3,45;3,68;3,40;3,53;91;87,8;87,2;81,3;83,8;93,3;82,1;72,1;79,3;0
+E1E123031;Ferdi Ashari Bahar;Dr. Natalis Ransi, S.Si., M.Cs.;2023;L;Kab. Konawe;SMM;UKT-6;LULUS;aktif;aktif;aktif;aktif;3,63;3,51;3,72;3,52;3,60;91;70,0;77,0;80,9;86,0;84,5;84,0;88,3;79,8;0
+E1E123032;FITRAH RIYADI;Dr. Natalis Ransi, S.Si., M.Cs.;2023;L;Kab. Kolaka;SMM;UKT-5;LULUS;aktif;aktif;aktif;aktif;3,40;3,28;3,24;3,13;3,25;91;82,4;75,8;74,9;83,2;70,1;75,4;55,4;77,3;0
+E1E123033;Gloriyan Gerhan Mangalla;Dr. Natalis Ransi, S.Si., M.Cs.;2023;L;Kota Kendari;SNBP;UKT-5;LULUS;aktif;aktif;aktif;aktif;3,42;3,56;3,46;3,50;3,49;91;75,9;78,9;70,4;83,5;82,1;71,8;79,2;75,8;0
+E1E123034;KIKAN PRATIWI R;Dr. Natalis Ransi, S.Si., M.Cs.;2023;P;Kab. Konawe Selatan;SNBT;UKT-5;LULUS;aktif;aktif;aktif;aktif;3,56;3,74;3,66;3,83;3,70;91;73,8;79,2;79,7;82,2;91,5;76,4;80,1;82,4;0
+E1E123035;LA ODE AZWAR AIMAN;Dr. Natalis Ransi, S.Si., M.Cs.;2023;L;Kab. Muna;SNBP;UKT-6;LULUS;aktif;aktif;aktif;aktif;3,78;3,66;3,89;3,84;3,79;91;88,3;94,2;78,7;91,7;83,9;93,6;84,8;82,1;0
+E1E123036;LA ODE MUHAMAD BINTANG YAMIR;Bambang Pramono, S.Si., M.T;2023;L;Kab. Konawe Kepulauan;SMM;UKT-4;LULUS;aktif;aktif;aktif;aktif;3,20;3,57;3,61;3,37;3,45;91;72,7;61,9;86,0;84,4;75,9;75,0;74,7;76,7;0
+E1E123037;LA ODE RIFASAL;Bambang Pramono, S.Si., M.T;2023;L;Kab. Buton Tengah;SNBP;UKT-3;LULUS;aktif;aktif;aktif;aktif;3,76;3,53;3,80;3,79;3,72;91;79,7;93,3;79,8;72,5;93,9;77,4;90,1;93,5;0
+E1E123038;M. AL-FATH NAZRIEL RAJAB;Bambang Pramono, S.Si., M.T;2023;L;Kab. Konawe;SNBT;UKT-6;LULUS;aktif;aktif;aktif;aktif;3,80;3,81;3,80;3,78;3,80;91;77,1;92,3;90,6;85,0;76,6;84,3;88,7;91,2;0
+E1E123039;Meisya Azisah;Bambang Pramono, S.Si., M.T;2023;P;Kab. Konawe;SNBP;UKT-1;LULUS;aktif;aktif;aktif;aktif;3,46;3,52;3,59;3,74;3,58;91;70,6;75,6;89,4;73,0;81,6;78,9;83,3;75,8;0
+E1E123040;MUH. ARIF RAHMAN GANI;Bambang Pramono, S.Si., M.T;2023;L;Kab. Bombana;SNBP;UKT-6;LULUS;aktif;aktif;aktif;aktif;3,22;3,31;3,42;3,20;3,29;91;72,1;85,0;78,0;71,6;73,1;75,4;69,8;79,2;0
+E1E123041;MUH. IKHWAN GHAZALAH TAMAR;Sutardi, S.Kom., M.T;2023;L;Kab. Buton;SMM;UKT-6;LULUS;aktif;aktif;aktif;aktif;3,47;3,17;3,60;3,54;3,44;91;80,1;64,8;71,5;88,2;85,6;70,7;65,8;84,1;0
+E1E123042;MUH. RIDWAN;Sutardi, S.Kom., M.T;2023;L;Kab. Kolaka Utara;SMM;UKT-5;TIDAK;aktif;aktif;aktif;aktif;2,54;2,79;2,80;3,06;2,80;91;58,9;63,5;57,6;63,3;59,9;72,8;69,6;65,1;0
+E1E123043;Muhammad Agil Marwan Rahman;Sutardi, S.Kom., M.T;2023;L;Kab. Buton Tengah;SNBT;UKT-1;LULUS;aktif;aktif;aktif;aktif;3,50;3,52;3,96;3,96;3,74;91;71,8;89,1;84,1;91,0;84,6;91,7;85,2;86,2;0
+E1E123044;MUHAMMAD DZAKI HIMAWAN PUTRA;Sutardi, S.Kom., M.T;2023;L;Kab. Wakatobi;SMM;UKT-7;LULUS;aktif;aktif;aktif;aktif;3,19;2,83;2,95;3,03;2,99;91;70,8;76,2;59,9;70,5;78,1;62,7;79,5;65,1;0
+E1E123045;MUHAMMAD FAQIH;Sutardi, S.Kom., M.T;2023;L;Kab. Buton Selatan;SMM;UKT-6;LULUS;aktif;aktif;aktif;aktif;2,82;3,10;3,12;3,23;3,08;91;73,9;64,5;83,7;90,5;75,5;81,1;66,8;75,0;0
+E1E123046;Nakila Aulia;L.M. Fid Aksara, S.Kom., M.Kom.;2023;P;Kota Baubau;SNBP;UKT-8;LULUS;aktif;aktif;aktif;aktif;3,40;3,00;3,50;3,52;3,35;91;78,2;78,3;76,6;75,0;71,9;85,2;76,1;76,9;0
+E1E123047;CITRA ANGGRAINI;;2023;P;Kab. Muna;SNBT;UKT-8;LULUS;aktif;aktif;aktif;aktif;2,99;2,85;3,20;3,09;3,04;91;63,8;61,2;69,8;76,8;67,2;78,5;69,7;64,8;0
+E1E123048;Rayhan Permana Putra;L.M. Fid Aksara, S.Kom., M.Kom.;2023;L;Kab. Kolaka;SNBP;UKT-8;TIDAK;aktif;aktif;cuti;aktif;3,54;3,09;;3,23;3,27;67;83,9;83,9;73,3;76,7;;;76,1;77,9;0
+E1E123049;Rezky Aulia;L.M. Fid Aksara, S.Kom., M.Kom.;2023;P;Kab. Konawe Selatan;SNBP;UKT-8;TIDAK;aktif;aktif;cuti;aktif;3,84;3,70;;3,74;3,76;67;81,1;84,3;91,2;82,5;;;82,0;81,8;0
+E1E123050;Risvha Sandria Nizar;L.M. Fid Aksara, S.Kom., M.Kom.;2023;P;Kab. Buton Tengah;SMM;UKT-8;TIDAK;aktif;aktif;aktif;aktif;2,96;2,69;2,64;2,71;2,74;91;74,4;81,9;70,0;64,1;70,4;65,5;66,0;77,2;0
+E1E123051;Siti Samriah;Prof. Dr. Ir. La Ode Muhammad Golok Jaya, ST., MT.;2023;P;Kab. Buton;SNBP;UKT-5;LULUS;aktif;aktif;aktif;aktif;3,92;3,96;4,00;4,00;3,97;91;93,8;93,0;90,1;94,0;87,3;87,3;92,5;95,0;0
+E1E123052;SYALSA ANANDA;Prof. Dr. Ir. La Ode Muhammad Golok Jaya, ST., MT.;2023;P;Kab. Muna Barat;SMM;UKT-4;LULUS;aktif;aktif;aktif;aktif;3,68;3,47;3,59;3,57;3,57;91;76,8;88,5;85,3;87,4;70,9;84,8;76,1;71,3;0
+E1E123053;VALERINA AZZAHRA;Prof. Dr. Ir. La Ode Muhammad Golok Jaya, ST., MT.;2023;P;Kab. Wakatobi;SNBT;UKT-4;LULUS;aktif;aktif;aktif;aktif;3,66;3,46;3,76;3,87;3,69;91;89,3;89,8;78,9;74,6;83,3;86,4;86,0;78,4;0
+E1E123054;ZAID HELSINKI PUTRA;Prof. Dr. Ir. La Ode Muhammad Golok Jaya, ST., MT.;2023;L;Kab. Buton;SNBT;UKT-6;LULUS;aktif;aktif;aktif;aktif;3,59;3,47;3,62;3,53;3,55;91;83,9;92,1;83,0;81,6;86,6;81,6;73,8;66,2;0
+E1E123055;ZULFIKAR JAISYUL USRA AL ASYARI;Prof. Dr. Ir. La Ode Muhammad Golok Jaya, ST., MT.;2023;L;Kota Baubau;SNBP;UKT-3;TIDAK;aktif;aktif;aktif;aktif;3,55;3,31;3,62;3,78;3,56;91;87,1;89,1;84,1;78,5;90,0;83,2;87,3;89,9;0
+E1E123056;Abdul Azis;La Ode Muhammad Bahtiar Aksara, S.T., M.T.;2023;L;Kab. Muna;SNBT;UKT-6;LULUS;aktif;aktif;aktif;aktif;3,17;3,12;3,08;3,03;3,10;91;72,5;72,9;82,4;62,5;77,6;77,5;72,7;81,8;0
+E1E123057;AHMAD FARHAN RAMADHANSYAH;La Ode Muhammad Bahtiar Aksara, S.T., M.T.;2023;L;Kab. Konawe Kepulauan;SNBT;UKT-1;TIDAK;aktif;aktif;aktif;aktif;3,09;2,91;3,21;2,96;3,04;91;66,3;66,9;62,0;64,7;72,7;74,6;57,9;72,3;0
+E1E123058;Al Mustakfi Zulbilal Safyat;La Ode Muhammad Bahtiar Aksara, S.T., M.T.;2023;L;Kab. Konawe Selatan;SNBP;UKT-7;LULUS;aktif;aktif;aktif;aktif;3,65;3,69;3,75;3,74;3,71;91;86,6;83,6;91,3;85,8;74,8;89,9;82,5;85,4;0
+E1E123059;ALFA CHRISTO REOMEGA;La Ode Muhammad Bahtiar Aksara, S.T., M.T.;2023;L;Kab. Bombana;SMM;UKT-2;LULUS;aktif;aktif;aktif;aktif;2,80;2,91;2,80;2,31;2,70;91;58,5;70,5;76,8;58,8;70,1;56,2;62,6;59,5;0
+E1E123060;Alvin S. Padangaran;La Ode Muhammad Bahtiar Aksara, S.T., M.T.;2023;L;Kab. Muna Barat;SMM;UKT-2;LULUS;aktif;aktif;aktif;aktif;3,26;3,35;3,46;3,33;3,35;91;76,3;79,6;85,5;85,1;68,4;75,5;68,4;75,9;0
+E1E123061;Ayu Lutfiah;Adha Mashur Sajiah, M.Eng.;2023;P;Kab. Muna;SNBT;UKT-4;LULUS;aktif;aktif;aktif;aktif;3,38;3,13;3,54;3,48;3,38;91;74,8;85,4;73,6;67,2;74,1;79,0;78,0;67,6;0
+E1E123062;Chandra Prasetya;Adha Mashur Sajiah, M.Eng.;2023;L;Kota Kendari;SMM;UKT-6;LULUS;aktif;aktif;aktif;aktif;3,81;3,27;3,89;3,70;3,66;91;80,9;85,2;81,5;63,6;80,4;87,5;68,1;86,3;0
+E1E123063;Fajar Adika Rahman;Adha Mashur Sajiah, M.Eng.;2023;L;Kota Baubau;SMM;UKT-4;LULUS;aktif;aktif;aktif;aktif;3,58;3,16;3,34;3,10;3,29;91;75,8;82,3;66,8;76,9;83,3;76,7;70,0;66,8;0
+E1E123064;Ivan ramadhan;Adha Mashur Sajiah, M.Eng.;2023;L;Kab. Konawe Kepulauan;SMM;UKT-2;LULUS;aktif;aktif;aktif;aktif;2,98;2,92;3,29;3,17;3,09;91;73,3;74,0;69,6;77,5;76,6;78,7;69,4;60,4;0
+E1E123065;JUMARIA;Adha Mashur Sajiah, M.Eng.;2023;P;Kab. Bombana;SNBT;UKT-4;LULUS;aktif;aktif;aktif;aktif;3,37;3,42;3,46;3,60;3,46;91;67,9;82,1;80,2;75,1;69,9;78,8;71,9;72,7;0
+E1E123066;LA ODE MUHAMMAD REZA SA'AD MAHADI PUTRA;Rizal Adi Saputra, S.T., M.Kom.;2023;L;Kota Kendari;SNBT;UKT-2;LULUS;aktif;aktif;aktif;aktif;3,23;3,10;3,42;3,44;3,30;91;79,5;84,1;72,9;75,0;71,9;76,7;65,1;81,1;0
+E1E123067;Lucky Awarda Sanjung;Rizal Adi Saputra, S.T., M.Kom.;2023;L;Kab. Konawe;SNBT;UKT-2;LULUS;aktif;aktif;aktif;aktif;3,97;3,88;3,71;3,96;3,88;91;94,4;91,1;84,2;89,1;90,3;90,5;90,4;89,3;0
+E1E123068;MUH REIHAN AL-ANWARI;Rizal Adi Saputra, S.T., M.Kom.;2023;L;Kab. Kolaka Timur;SMM;UKT-8;TIDAK;aktif;aktif;aktif;cuti;2,42;2,38;2,21;;2,33;62;57,0;63,7;64,1;60,6;62,2;67,7;;;0
+E1E123069;MUH. RANDY KURNIAWAN;Sutardi, S.Kom., M.T;2023;L;Kab. Konawe Selatan;SNBT;UKT-1;LULUS;aktif;aktif;aktif;aktif;3,76;3,88;3,62;3,56;3,71;91;91,5;94,6;91,0;93,9;81,3;91,0;83,8;78,5;0
+E1E123070;MUHAMMAD ALIFLUQMAN SYAH;Rizal Adi Saputra, S.T., M.Kom.;2023;L;Kab. Konawe Kepulauan;SNBP;UKT-3;TIDAK;aktif;aktif;aktif;aktif;2,36;2,40;2,49;2,73;2,56;86;65,2;70,8;61,0;64,2;65,3;63,3;60,1;61,3;1
+E1E123071;Muhammad Fathan Fuad;Ir. Subardin. S.T, M.T;2023;L;Kab. Buton Selatan;SNBT;UKT-5;LULUS;aktif;aktif;aktif;aktif;3,95;3,84;3,61;3,70;3,77;91;88,8;93,8;77,6;86,2;91,9;76,0;84,9;84,6;0
+E1E123072;Muhammad Rafli Radiyatul Zulfikar;Ir. Subardin. S.T, M.T;2023;L;Kab. Konawe Selatan;SMM;UKT-6;LULUS;aktif;aktif;aktif;aktif;3,42;3,31;3,38;3,57;3,42;91;73,7;92,7;87,3;86,3;69,7;77,5;74,8;73,7;0
+E1E123073;Rabiatul Adawia;Ir. Subardin. S.T, M.T;2023;P;Kab. Konawe Utara;SNBP;UKT-4;TIDAK;aktif;aktif;aktif;aktif;2,72;2,63;3,08;2,82;2,82;87;54,8;67,5;69,3;68,0;66,6;61,4;72,1;61,9;0
+E1E123074;RAHMAH YUNIATI;Ir. Subardin. S.T, M.T;2023;P;Kota Baubau;SNBT;UKT-7;LULUS;aktif;aktif;aktif;aktif;3,90;3,81;3,79;3,79;3,82;91;90,3;88,0;94,5;90,9;89,2;93,6;75,9;93,4;0
+E1E123075;RISKA AMALIA HAMSIR;Isnawaty, S.Si., MT.;2023;P;Kab. Buton;SMM;UKT-7;TIDAK;aktif;aktif;aktif;aktif;3,80;3,85;3,84;3,54;3,76;91;83,4;90,1;89,3;86,6;86,6;82,7;76,3;80,4;0
+E1E123076;RIZKY AMALIA;Ir. Subardin. S.T, M.T;2023;P;Kab. Konawe Selatan;SNBT;UKT-7;LULUS;aktif;aktif;aktif;aktif;3,86;3,92;3,92;4,00;3,93;91;75,3;89,7;90,3;92,5;88,3;80,1;94,0;92,7;0
+E1E123077;SLAMET DZUBAIR ALFATH;Isnawaty, S.Si., MT.;2023;L;Kab. Wakatobi;SNBT;UKT-6;LULUS;aktif;aktif;aktif;aktif;3,25;3,13;3,01;2,85;3,06;91;71,9;79,3;73,1;68,9;70,1;65,7;74,4;71,9;0
+E1E123078;Waode Sagita Ramadhani Bahmid;Adha Mashur Sajiah, M.Eng.;2023;P;Kab. Buton Tengah;SNBP;UKT-4;LULUS;aktif;aktif;aktif;aktif;3,65;3,53;3,71;3,92;3,70;91;78,1;83,8;79,4;73,5;71,4;75,4;85,7;89,5;0
+E1E124001;A. MUFIDAH IDRIS;Isnawaty, S.Si., MT.;2024;P;Kab. Buton Selatan;SMM;UKT-8;LULUS;aktif;aktif;aktif;aktif;3,72;3,80;3,65;3,65;3,71;91;77,6;88,9;89,7;82,9;87,0;78,5;89,0;78,1;0
+E1E124002;ABDUL RAHIM HUSEIN;Ilham Julian Efendi, S.T., M.T.;2024;L;Kab. Konawe Utara;SMM;UKT-7;LULUS;aktif;aktif;aktif;aktif;3,06;3,33;3,31;3,10;3,26;91;70,0;82,9;88,6;83,4;80,7;82,6;64,5;72,9;1
+E1E124003;AQNY DANU UTAMI;Sutardi, S.Kom., M.T;2024;P;Kab. Wakatobi;SNBT;UKT-6;TIDAK;aktif;aktif;aktif;aktif;2,80;2,30;2,70;2,35;2,53;88;64,1;66,5;69,3;56,4;63,0;61,7;65,8;56,9;0
+E1E124004;AWALIYAH FADHILATUN NISA;Statiswaty, ST., MM.Si.;2024;P;Kab. Buton Selatan;SNBT;UKT-4;LULUS;aktif;aktif;aktif;aktif;3,72;3,79;3,96;4,00;3,87;91;78,8;87,1;87,6;90,8;81,8;90,3;92,9;89,0;0
+E1E124005;ELANG FIRMANSYAH;Asa Hari Wibowo;2024;L;Kab. Kolaka;SMM;UKT-8;LULUS;aktif;aktif;aktif;aktif;3,12;2,17;2,51;2,43;2,67;86;72,0;72,2;58,0;75,7;67,7;68,9;64,9;61,9;2
+E1E124006;FARID KHADHRA RAMADHAN;Muh. Yamin, ST., M.Eng.;2024;L;Kab. Buton;SMM;UKT-1;TIDAK;aktif;aktif;cuti;aktif;2,80;3,20;;3,06;3,03;64;71,4;79,4;83,5;75,9;;;78,3;71,0;0
+E1E124007;LA ODE MUHAMAD DIRGA;Dr. Ir. Muhammad Ihsan Sarita, M.Kom.;2024;L;Kab. Buton Tengah;SNBP;UKT-3;LULUS;aktif;aktif;aktif;aktif;3,76;3,85;3,88;3,88;3,85;91;92,1;92,8;90,3;91,1;88,9;89,1;82,5;91,5;0
+E1E124008;LA ODE MUHAMMAD SULTHAN KOLOGOU;Bambang Pramono, S.Si., M.T;2024;L;Kab. Bombana;SNBP;UKT-8;LULUS;aktif;aktif;aktif;aktif;3,46;3,08;3,16;2,77;3,11;91;77,8;75,9;79,2;67,3;76,5;77,6;63,6;65,0;0
+E1E124009;MUHAMAD ASHARUL AWAL;Jumadil Nangi, S.Kom., M.Kom.;2024;L;Kab. Konawe Utara;SNBT;UKT-7;LULUS;aktif;aktif;aktif;aktif;3,53;3,42;3,38;3,45;3,44;91;68,0;80,5;80,0;79,0;66,8;64,0;83,7;76,1;0
+E1E124010;MUHAMMAD ROZZAAQ NUR RAMADHAN;Dr. Natalis Ransi, S.Si., M.Cs.;2024;L;Kab. Muna Barat;SMM;UKT-2;LULUS;aktif;aktif;aktif;aktif;2,87;2,98;2,80;2,87;2,88;91;64,5;75,1;76,5;83,7;72,8;66,2;74,5;67,5;0
+E1E124011;NABIL DWI SYAPUTRA;Rizal Adi Saputra, S.T., M.Kom.;2024;L;Kab. Muna;SNBT;UKT-2;LULUS;aktif;aktif;aktif;aktif;3,37;3,35;3,46;3,61;3,45;91;67,2;83,7;79,5;80,7;83,6;70,5;79,6;74,6;0
+E1E124012;NINDY ASMAWATY;Adha Mashur Sajiah, M.Eng.;2024;P;Kab. Muna;SMM;UKT-8;TIDAK;aktif;aktif;aktif;aktif;3,58;3,70;3,68;3,49;3,62;91;72,5;81,3;79,4;86,9;87,2;83,3;80,2;77,5;0
+E1E124013;PUTU EKA FEBRIANI;La Ode Muhammad Bahtiar Aksara, S.T., M.T.;2024;P;Kab. Buton Tengah;SNBP;UKT-5;TIDAK;aktif;aktif;cuti;cuti;4,00;3,91;;;3,95;44;87,9;95,6;91,5;94,3;;;;;0
+E1E124014;RESKY YANI;Ir. Subardin. S.T, M.T;2024;P;Kab. Kolaka;SNBT;UKT-1;LULUS;aktif;aktif;aktif;aktif;3,28;3,45;3,26;3,15;3,29;91;82,7;86,1;76,1;78,2;70,4;90,2;76,2;81,9;0
+E1E124015;REZKI ALYA PASRUN;Prof. Dr. Ir. La Ode Muhammad Golok Jaya, ST., MT.;2024;P;Kab. Kolaka Utara;SMM;UKT-5;LULUS;aktif;aktif;aktif;aktif;3,08;3,42;3,21;3,28;3,25;91;68,9;71,5;82,2;78,4;66,8;80,1;68,0;82,3;0
+E1E124016;SHEERA ANNISA;Isnawaty, S.Si., MT.;2024;P;Kab. Konawe Selatan;SMM;UKT-5;LULUS;aktif;aktif;aktif;aktif;3,53;3,45;3,68;3,78;3,61;91;79,9;88,0;88,2;86,8;79,4;84,0;76,7;80,6;0
+E1E124017;SYAFIATUL ADAWIAH;L.M. Fid Aksara, S.Kom., M.Kom.;2024;P;Kab. Kolaka Utara;SNBT;UKT-1;LULUS;aktif;aktif;aktif;aktif;4,00;3,98;4,00;4,00;3,99;91;92,9;94,7;94,0;93,9;89,7;87,9;92,2;87,2;0
+E1E124018;SYAKILA MEILANA RUSLIN;Sutardi, S.Kom., M.T;2024;P;Kab. Konawe Utara;SMM;UKT-1;LULUS;aktif;aktif;aktif;aktif;3,55;3,64;3,66;3,63;3,62;91;62,0;81,9;70,2;78,1;84,6;70,5;82,3;79,6;0
+E1E124019;THALIA DWI PUSPITA AYU;Statiswaty, ST., MM.Si.;2024;P;Kab. Konawe Selatan;SNBT;UKT-5;LULUS;aktif;aktif;aktif;aktif;3,34;3,37;3,72;3,53;3,50;91;64,4;87,3;79,3;75,4;84,3;87,4;90,1;79,1;0
+E1E124020;WA LIANDANI;Asa Hari Wibowo;2024;P;Kab. Konawe Utara;SNBT;UKT-7;LULUS;aktif;aktif;aktif;aktif;3,66;3,48;3,58;3,61;3,58;91;81,6;75,9;82,8;79,3;74,8;86,1;86,7;78,6;0
+E1E124021;WA ODE INDAH NURRAMADHANI;Muhammad Irwan Syahib, S.T., M.Kom.;2024;P;Kab. Buton Utara;SNBT;UKT-4;LULUS;aktif;aktif;aktif;aktif;3,90;3,79;3,58;3,78;3,75;91;85,4;94,7;93,6;91,6;92,1;91,8;88,6;88,7;0
+E1E124022;WA RAHMIYANTI;Dr. Ir. Muhammad Ihsan Sarita, M.Kom.;2024;P;Kab. Kolaka Timur;SNBP;UKT-1;LULUS;aktif;aktif;aktif;aktif;3,83;3,68;3,70;3,60;3,70;91;79,9;86,6;84,2;81,4;75,5;93,6;79,1;82,6;0
+E1E124023;A. TENRY LIU MEY ASPAT COLLE;Bambang Pramono, S.Si., M.T;2024;P;Kota Baubau;SMM;UKT-8;LULUS;aktif;aktif;aktif;aktif;3,37;3,37;3,61;2,92;3,32;91;75,6;85,0;83,4;70,0;87,4;78,5;74,1;70,1;0
+E1E124024;AGUS CASHFLOWER AKBAR;Jumadil Nangi, S.Kom., M.Kom.;2024;L;Kab. Wakatobi;SNBP;UKT-8;LULUS;aktif;aktif;aktif;aktif;3,55;3,66;3,84;3,70;3,69;91;70,3;81,1;74,3;91,2;75,0;89,6;73,3;82,4;0
+E1E124025;AGUS HARTONO;Dr. Natalis Ransi, S.Si., M.Cs.;2024;L;Kota Kendari;SNBT;UKT-4;LULUS;aktif;aktif;aktif;aktif;3,12;3,22;3,34;3,27;3,24;91;62,7;59,9;72,8;77,5;73,6;80,4;69,2;63,9;0
+E1E124026;AIRUL ROFIQ RAMADHAN;Rizal Adi Saputra, S.T., M.Kom.;2024;L;Kab. Muna Barat;SMM;UKT-1;LULUS;aktif;aktif;aktif;aktif;3,42;3,48;3,55;3,07;3,38;91;73,2;87,4;76,6;88,6;77,1;84,5;70,5;65,5;0
+E1E124027;ANANDA ADEN PUTRA;La Ode Muhammad Bahtiar Aksara, S.T., M.T.;2024;L;Kab. Konawe;SNBP;UKT-8;LULUS;aktif;aktif;aktif;aktif;3,67;3,76;3,62;3,59;3,66;91;83,4;77,6;90,8;87,4;83,4;89,1;79,9;88,3;0
+E1E124028;ANDER GIBRAN SIREGAR;Ir. Subardin. S.T, M.T;2024;L;Kab. Kolaka Timur;SNBT;UKT-6;LULUS;aktif;aktif;aktif;aktif;2,85;2,86;3,04;2,88;2,91;91;59,4;71,2;70,0;79,0;70,7;70,9;70,0;64,0;0
+E1E124029;ANISSA SALSABILA;Prof. Dr. Ir. La Ode Muhammad Golok Jaya, ST., MT.;2024;P;Kab. Muna;SMM;UKT-5;TIDAK;aktif;aktif;aktif;aktif;3,07;3,00;2,95;2,63;2,91;91;71,4;80,0;89,2;76,3;72,4;76,9;68,7;71,6;0
+E1E124030;ASRAF FALAJ BUNTALA;Ilham Julian Efendi, S.T., M.T.;2024;L;Kab. Buton;SNBT;UKT-5;LULUS;aktif;aktif;aktif;aktif;3,94;3,94;3,79;3,92;3,89;91;83,6;88,9;89,9;90,5;91,8;78,4;89,7;86,3;0
+E1E124031;DIVA PRATIWI SARMUDIN;L.M. Fid Aksara, S.Kom., M.Kom.;2024;P;Kota Kendari;SNBT;UKT-6;LULUS;aktif;aktif;aktif;aktif;3,64;3,49;3,71;3,37;3,55;91;74,6;84,5;71,3;85,6;81,3;76,4;70,7;78,1;0
+E1E124032;ELDA INDAH SANDA LANGI;Sutardi, S.Kom., M.T;2024;P;Kab. Wakatobi;SNBT;UKT-3;LULUS;aktif;aktif;aktif;aktif;3,35;3,37;3,21;3,09;3,25;91;69,5;82,6;71,8;74,3;84,1;74,5;82,7;77,3;0
+E1E124033;FADHILAH FAJAR RAHMA HEDA;Statiswaty, ST., MM.Si.;2024;P;Kota Baubau;SNBP;UKT-2;LULUS;aktif;aktif;aktif;aktif;4,00;4,00;3,96;3,92;3,97;91;94,2;93,7;90,2;93,1;90,4;93,9;92,1;89,2;0
+E1E124034;FAIRUZ NAILAL RAJWA PUTRI AMRAN;Asa Hari Wibowo;2024;P;Kab. Muna;SMM;UKT-6;LULUS;aktif;aktif;aktif;aktif;3,86;3,72;3,85;3,70;3,78;91;75,3;92,2;89,0;78,8;80,1;83,1;86,5;88,8;0
+E1E124035;FATIH MUHAMMAD BINTANG POSSUMAH;Rizal Adi Saputra, S.T., M.Kom.;2024;L;Kab. Kolaka Utara;SNBT;UKT-7;LULUS;aktif;aktif;aktif;aktif;3,95;3,98;3,96;3,87;3,94;91;93,5;94,2;90,5;87,8;93,0;89,3;79,3;91,7;0
+E1E124036;FRISILIA FEBIOLA;Dr. Ir. Muhammad Ihsan Sarita, M.Kom.;2024;P;Kab. Kolaka;SNBP;UKT-4;LULUS;aktif;aktif;aktif;aktif;3,78;3,81;3,84;3,88;3,83;91;80,1;91,7;92,0;90,1;94,1;90,0;87,4;87,2;0
+E1E124037;GILANG SYAH FITRAH RAMADHAN;Rizal Adi Saputra, S.T., M.Kom.;2024;L;Kab. Kolaka;SNBT;UKT-2;LULUS;aktif;aktif;aktif;aktif;3,32;3,01;3,40;3,12;3,21;91;69,7;68,3;68,1;61,6;81,4;72,5;72,0;69,0;0
+E1E124038;GITA PRANGESTI;Bambang Pramono, S.Si., M.T;2024;P;Kab. Buton Tengah;SNBT;UKT-7;LULUS;aktif;aktif;aktif;aktif;3,02;3,28;2,99;3,35;3,16;91;64,7;69,5;69,4;72,9;61,1;74,3;75,7;82,0;0
+E1E124039;LA ODE GUNTUR KAIMUDIN;Jumadil Nangi, S.Kom., M.Kom.;2024;L;Kab. Konawe Selatan;SNBP;UKT-8;LULUS;aktif;aktif;aktif;aktif;4,00;4,00;3,80;3,96;3,94;91;90,0;90,0;90,9;94,8;91,7;91,0;88,7;94,7;0
+E1E124040;LA ODE MUHAMAD INDRA RUKMANA;Dr. Natalis Ransi, S.Si., M.Cs.;2024;L;Kab. Konawe Kepulauan;SNBT;UKT-7;LULUS;aktif;aktif;aktif;aktif;3,94;3,71;3,92;3,92;3,87;91;80,7;88,1;70,3;74,0;92,0;88,7;90,8;86,0;0
+E1E124041;MIQDAD ASYRAF RIZQULLAH;Adha Mashur Sajiah, M.Eng.;2024;L;Kab. Muna Barat;SNBP;UKT-5;TIDAK;aktif;aktif;aktif;aktif;3,05;3,15;2,92;2,80;2,98;91;78,5;84,0;76,9;80,9;65,5;69,4;71,6;69,3;0
+E1E124042;MUH. FAHRIL;La Ode Muhammad Bahtiar Aksara, S.T., M.T.;2024;L;Kab. Bombana;SMM;UKT-3;LULUS;aktif;aktif;aktif;aktif;2,95;3,06;2,80;3,16;2,99;91;72,1;74,0;77,7;73,8;67,8;60,0;72,0;67,6;0
+E1E124043;MUH. NUR ALAM SYAHRIR;Ir. Subardin. S.T, M.T;2024;L;Kab. Konawe;SMM;UKT-1;TIDAK;aktif;aktif;aktif;aktif;2,84;2,78;2,78;2,91;2,82;88;55,0;73,3;65,4;70,6;77,0;53,3;65,3;66,3;0
+E1E124044;MUH. YUSUF;Prof. Dr. Ir. La Ode Muhammad Golok Jaya, ST., MT.;2024;L;Kab. Buton Utara;SMM;UKT-3;LULUS;aktif;aktif;aktif;aktif;3,19;2,99;3,18;2,84;3,04;91;69,0;81,1;72,0;70,4;71,3;90,3;64,8;62,9;0
+E1E124045;MUHAMMAD RIZKY YAMIN;Rizal Adi Saputra, S.T., M.Kom.;2024;L;Kab. Konawe Utara;SNBP;UKT-8;LULUS;aktif;aktif;aktif;aktif;3,24;3,15;3,30;3,24;3,23;91;65,6;75,8;76,5;72,2;68,0;81,1;66,5;72,7;0
+E1E124046;NEYSA RAZANA MAHNEERAH;Isnawaty, S.Si., MT.;2024;P;Kab. Konawe Selatan;SNBT;UKT-5;LULUS;aktif;aktif;aktif;aktif;3,79;3,79;3,71;3,79;3,77;91;82,9;82,8;88,4;79,5;91,8;69,9;80,6;88,3;0
+E1E124047;NIKMAL ANAKORUO;L.M. Fid Aksara, S.Kom., M.Kom.;2024;L;Kab. Wakatobi;SNBP;UKT-6;LULUS;aktif;aktif;aktif;aktif;3,50;3,28;3,44;3,53;3,43;91;77,0;81,1;69,5;73,1;68,7;67,3;72,7;57,6;0
+E1E124048;RAHMI;Sutardi, S.Kom., M.T;2024;P;Kab. Konawe;SNBP;UKT-7;LULUS;aktif;aktif;aktif;aktif;3,86;3,85;3,91;4,00;3,91;91;92,1;90,0;90,9;94,5;79,7;91,5;91,0;93,6;0
+E1E124049;SAFARIL ADAM;Statiswaty, ST., MM.Si.;2024;L;Kab. Konawe Utara;SNBP;UKT-7;TIDAK;aktif;aktif;aktif;aktif;3,10;3,17;3,21;3,26;3,19;91;69,0;70,9;86,7;77,1;66,8;68,6;71,9;70,4;0
+E1E124050;SASKYA MEYTRA ODE;Asa Hari Wibowo;2024;P;Kota Baubau;SNBT;UKT-2;TIDAK;aktif;aktif;aktif;aktif;3,56;3,27;3,55;3,83;3,55;91;87,9;82,6;76,3;82,5;82,3;75,1;76,6;92,8;0
+E1E124051;SRI MAHARANI;RYAN RINALDI HADISTIO, S.Kom., M.Kom.;2024;P;Kab. Konawe;SNBP;UKT-5;TIDAK;aktif;aktif;cuti;aktif;3,10;2,48;;2,93;2,97;67;75,5;69,0;69,2;66,7;;;61,3;65,6;2
+E1E124052;SUCI WULANDARI;Dr. Ir. Muhammad Ihsan Sarita, M.Kom.;2024;P;Kab. Muna;SNBT;UKT-4;LULUS;aktif;aktif;aktif;aktif;3,56;3,75;3,80;3,70;3,71;91;73,6;87,1;82,7;81,0;83,3;92,9;74,9;86,5;0
+E1E124053;SYAFIQ DAWWAS;Bambang Pramono, S.Si., M.T;2024;L;Kab. Konawe Selatan;SNBT;UKT-8;TIDAK;aktif;aktif;aktif;aktif;1,52;1,72;1,46;1,77;1,81;70;57,5;74,1;71,0;58,7;58,2;65,0;55,1;61,7;6
+E1E124054;SYAWAL AHMAD RABIUL;Jumadil Nangi, S.Kom., M.Kom.;2024;L;Kab. Konawe Selatan;SNBT;UKT-5;TIDAK;aktif;aktif;aktif;aktif;2,35;2,23;2,41;2,38;2,39;85;72,0;50,1;60,4;63,2;67,8;71,6;69,5;63,7;1
+E1E124055;ABDILLAH JUMAWAL KODA;Dr. Natalis Ransi, S.Si., M.Cs.;2024;L;Kab. Kolaka Utara;SNBP;UKT-6;TIDAK;aktif;aktif;aktif;aktif;3,15;3,11;3,09;3,17;3,13;88;67,9;67,9;81,6;73,5;73,3;69,3;59,3;82,7;0
+E1E124056;ALISCHA PUTRI WULAN AZ-ZAHWA;Adha Mashur Sajiah, M.Eng.;2024;P;Kota Kendari;SNBT;UKT-8;LULUS;aktif;aktif;aktif;aktif;3,51;3,23;3,09;3,58;3,34;88;63,7;80,3;82,7;70,0;73,6;54,7;69,0;83,6;0
+E1E124057;ANNISA NURUL FAIZAH;La Ode Muhammad Bahtiar Aksara, S.T., M.T.;2024;P;Kab. Buton Utara;SNBP;UKT-6;LULUS;aktif;aktif;aktif;aktif;4,00;4,00;3,96;3,87;3,96;91;89,7;93,1;95,7;94,5;90,6;88,4;90,0;91,3;0
+E1E124058;ARRIYA RAHALDI AL KANDARI;Rizal Adi Saputra, S.T., M.Kom.;2024;L;Kab. Buton Selatan;SNBP;UKT-3;LULUS;aktif;aktif;aktif;aktif;3,97;3,84;3,84;3,74;3,84;91;91,1;91,0;84,9;80,7;89,3;93,4;87,1;67,6;0
+E1E124059;CINTA WARDANA;Ir. Subardin. S.T, M.T;2024;P;Kab. Konawe Selatan;SMM;UKT-4;LULUS;aktif;aktif;aktif;aktif;3,90;3,92;3,79;3,80;3,85;91;84,8;90,5;82,1;92,4;89,5;78,2;86,0;74,9;0
+E1E124060;FAJRINA AULIA AMLAN;Prof. Dr. Ir. La Ode Muhammad Golok Jaya, ST., MT.;2024;P;Kota Kendari;SNBT;UKT-5;LULUS;aktif;aktif;aktif;aktif;3,95;3,92;3,96;4,00;3,96;91;90,2;83,9;87,3;93,1;90,4;85,9;89,4;89,8;0
+E1E124061;KAHAR MUNAJAT;Isnawaty, S.Si., MT.;2024;L;Kota Kendari;SMM;UKT-5;TIDAK;aktif;aktif;aktif;cuti;3,32;3,18;3,24;;3,24;68;62,1;76,5;66,7;74,6;75,4;74,6;;;0
+E1E124062;LA ODE AFDAL MUNIFA;L.M. Fid Aksara, S.Kom., M.Kom.;2024;L;Kab. Buton Utara;SNBT;UKT-5;LULUS;aktif;aktif;aktif;aktif;3,57;3,28;3,29;3,41;3,38;91;87,5;72,3;65,0;80,9;74,5;66,5;68,4;80,6;0
+E1E124063;LA ODE MUAMMAR RAIHAN SALADIN;Sutardi, S.Kom., M.T;2024;L;Kota Baubau;SMM;UKT-7;LULUS;aktif;aktif;aktif;aktif;2,75;3,29;3,19;3,18;3,12;91;63,3;73,1;71,2;71,7;67,5;69,7;72,3;61,8;0
+E1E124064;LA ODE MUHAMAD AHLUL BAIT;Ilham Julian Efendi, S.T., M.T.;2024;L;Kota Kendari;SNBT;UKT-4;LULUS;aktif;aktif;aktif;aktif;3,56;3,10;3,22;3,26;3,27;91;82,3;80,5;72,4;77,4;78,9;69,9;72,4;83,6;0
+E1E124065;LA ODE MUHAMMAD FAUZILAZHIM;Asa Hari Wibowo;2024;L;Kab. Buton;SMM;UKT-8;LULUS;aktif;aktif;aktif;aktif;3,14;2,95;3,18;3,29;3,14;91;70,6;70,1;72,2;72,2;72,8;77,4;75,2;82,4;0
+E1E124066;LA ODE NAUVAL AQIILAH TSAQIF;Muh. Yamin, ST., M.Eng.;2024;L;Kab. Buton Utara;SNBT;UKT-4;LULUS;aktif;aktif;aktif;aktif;3,11;2,95;3,02;3,03;3,03;91;76,3;67,5;61,3;67,0;76,1;74,1;68,7;61,7;0
+E1E124067;MAYA AGUSTIN;Dr. Ir. Muhammad Ihsan Sarita, M.Kom.;2024;P;Kab. Kolaka Utara;SNBT;UKT-3;LULUS;aktif;aktif;aktif;aktif;3,43;3,35;3,62;3,77;3,55;91;76,5;84,5;89,1;77,0;77,7;80,8;80,9;80,9;0
+E1E124068;MIKHAEL ABRAHAM WIDIANTO;Rizal Adi Saputra, S.T., M.Kom.;2024;L;Kab. Konawe Kepulauan;SNBP;UKT-6;LULUS;aktif;aktif;aktif;aktif;3,46;3,64;3,71;3,59;3,61;91;71,3;75,2;93,9;81,1;89,5;89,2;80,1;81,3;0
+E1E124069;MUH FILDAN PRATAMA;Jumadil Nangi, S.Kom., M.Kom.;2024;L;Kab. Buton Selatan;SMM;UKT-3;LULUS;aktif;aktif;aktif;aktif;3,72;3,66;3,72;3,42;3,63;91;78,7;86,6;79,7;80,6;86,7;81,1;76,4;71,4;0
+E1E124070;MUH. ISWAN SAH. N;Dr. Natalis Ransi, S.Si., M.Cs.;2024;L;Kab. Konawe Utara;SNBP;UKT-7;LULUS;aktif;aktif;aktif;aktif;3,44;3,45;3,61;3,44;3,49;91;82,3;86,1;80,0;87,8;79,7;77,9;75,1;70,8;0
+E1E124071;MUH.ALBYANSYAH QAISHAR POROSI;Adha Mashur Sajiah, M.Eng.;2024;L;Kab. Buton;SNBT;UKT-2;LULUS;aktif;aktif;aktif;aktif;2,84;2,68;2,91;2,77;2,80;91;74,1;58,7;60,4;77,7;77,5;60,2;55,8;67,0;0
+E1E124072;MUH.RABILDZAN;La Ode Muhammad Bahtiar Aksara, S.T., M.T.;2024;L;Kab. Wakatobi;SMM;UKT-4;LULUS;aktif;aktif;aktif;aktif;3,14;3,27;3,66;3,36;3,37;91;72,2;74,8;74,9;74,7;86,6;81,2;80,0;75,8;0
+E1E124073;MUHAMAD ASWAAD SATRIA PRATAMA;Ir. Subardin. S.T, M.T;2024;L;Kab. Bombana;SNBP;UKT-5;LULUS;aktif;aktif;aktif;aktif;3,61;3,78;3,80;3,82;3,76;91;75,1;84,2;86,1;90,4;88,3;85,5;75,5;75,1;0
+E1E124074;MUHAMMAD DZAKY FIRDAUS;Prof. Dr. Ir. La Ode Muhammad Golok Jaya, ST., MT.;2024;L;Kab. Bombana;SNBP;UKT-1;LULUS;aktif;aktif;aktif;aktif;3,90;3,72;4,00;3,79;3,85;91;89,7;91,4;90,3;88,4;87,5;86,1;77,8;81,0;0
+E1E124075;NABHIL NANDANA;Rizal Adi Saputra, S.T., M.Kom.;2024;L;Kab. Muna Barat;SNBT;UKT-8;LULUS;aktif;aktif;aktif;aktif;3,85;3,80;3,58;3,71;3,73;91;88,3;89,6;86,7;81,3;88,1;88,9;81,6;87,0;0
+E1E124076;PUTRI FADHILAH ZUHAIRAH;Isnawaty, S.Si., MT.;2024;P;Kota Baubau;SNBP;UKT-8;LULUS;aktif;aktif;aktif;aktif;3,76;3,35;3,46;3,35;3,47;91;79,1;89,8;81,4;63,8;78,8;67,7;73,5;63,9;0
+E1E124077;RIZKMAH LAILATUL RAMADHANI;L.M. Fid Aksara, S.Kom., M.Kom.;2024;P;Kab. Kolaka Utara;SMM;UKT-4;LULUS;aktif;aktif;aktif;aktif;3,41;3,36;3,46;3,17;3,35;91;84,5;75,5;89,4;86,3;80,3;75,4;74,0;60,4;0
+E1E124078;TOBING ADYA YAKOP;Sutardi, S.Kom., M.T;2024;L;Kab. Bombana;SNBP;UKT-4;LULUS;aktif;aktif;aktif;aktif;3,86;3,89;4,00;3,96;3,93;91;75,6;86,8;86,0;78,1;89,9;93,3;88,6;87,1;0
+E1E124079;VYOLA CECILIA POTTO;Statiswaty, ST., MM.Si.;2024;P;Kab. Bombana;SMM;UKT-4;LULUS;aktif;aktif;aktif;aktif;3,80;3,53;3,71;3,83;3,71;91;82,0;80,8;92,6;82,5;78,0;80,3;81,7;85,9;0
+E1E124080;WA ODE YURISMAWATI;Bambang Pramono, S.Si., M.T;2024;P;Kab. Buton Selatan;SNBT;UKT-8;TIDAK;aktif;aktif;aktif;aktif;3,90;3,72;3,84;3,70;3,79;91;88,3;90,5;86,4;83,2;90,6;70,8;78,8;83,9;0
+E1E124081;WAHAB RAHMAN SAPUTRA;Ilham Julian Efendi, S.T., M.T.;2024;L;Kab. Buton;SNBP;UKT-8;LULUS;aktif;aktif;aktif;aktif;3,65;3,88;3,91;3,92;3,85;91;89,5;88,7;94,1;90,9;86,1;93,3;91,4;83,1;0
+E1E124082;ZULFAN NURCAHAYDI;Ilham Julian Efendi, S.T., M.T.;2024;L;Kota Kendari;SNBT;UKT-4;TIDAK;aktif;aktif;aktif;aktif;2,62;2,45;2,72;2,48;2,57;86;66,3;71,4;84,1;63,0;67,1;73,6;70,8;75,1;0
+E1E125001;ABD. RAZAK;Isnawaty, S.Si., MT.;2025;L;Kab. Kolaka;SNBT;UKT-8;LULUS;aktif;aktif;aktif;;3,70;3,62;;;3,66;44;92,5;90,4;92,4;86,9;;;;;0
+E1E125002;ABDURRAHMAN AL-ARAFAH;Prof. Dr. Ir. La Ode Muhammad Golok Jaya, ST., MT.;2025;L;Kab. Buton Selatan;SNBP;UKT-6;LULUS;aktif;aktif;aktif;;3,82;3,88;;;3,85;44;76,3;89,3;83,9;86,3;;;;;0
+E1E125003;AFRIANI;Sutardi, S.Kom., M.T;2025;P;Kab. Konawe Utara;SNBP;UKT-4;LULUS;aktif;aktif;aktif;;3,94;3,76;;;3,84;44;80,6;87,3;83,0;85,8;;;;;0
+E1E125004;ANDI MAIVA ISMAR;L.M. Fid Aksara, S.Kom., M.Kom.;2025;P;Kab. Muna;SNBP;UKT-3;LULUS;aktif;aktif;aktif;;3,74;3,79;;;3,77;44;78,3;82,0;79,9;75,9;;;;;0
+E1E125005;ANNISA FITRIA ZAHRA AMIR;Isnawaty, S.Si., MT.;2025;P;Kab. Kolaka;SNBP;UKT-4;LULUS;aktif;aktif;aktif;;3,74;3,69;;;3,71;44;65,6;92,9;76,5;69,4;;;;;0
+E1E125006;DENYAWAN;Sutardi, S.Kom., M.T;2025;L;Kab. Kolaka Timur;SNBP;UKT-4;LULUS;aktif;aktif;aktif;;3,16;3,28;;;3,23;44;63,5;84,2;83,7;63,8;;;;;0
+E1E125007;DINO FAHRI;L.M. Fid Aksara, S.Kom., M.Kom.;2025;L;Kab. Kolaka Utara;SNBP;UKT-5;LULUS;aktif;aktif;aktif;;3,29;2,84;;;3,05;41;79,8;85,5;85,5;76,0;;;;;0
+E1E125008;FAINAL;Statiswaty, ST., MM.Si.;2025;L;Kab. Kolaka;SNBP;UKT-3;LULUS;aktif;aktif;aktif;;3,72;3,38;;;3,54;44;87,3;76,5;81,3;79,7;;;;;0
+E1E125009;FITRA NURUL FADYA;Asa Hari Wibowo;2025;P;Kab. Muna;SNBP;UKT-7;LULUS;aktif;aktif;aktif;;3,58;3,22;;;3,38;44;79,8;85,8;63,7;76,4;;;;;0
+E1E125010;GEDE SUDIATMIKA;Bambang Pramono, S.Si., M.T;2025;L;Kab. Muna;SMM;UKT-1;LULUS;aktif;aktif;aktif;;3,44;3,43;;;3,43;44;76,7;74,7;66,9;69,2;;;;;0
+E1E125011;HUSAIN MUBARAK;Asa Hari Wibowo;2025;L;Kab. Buton;SNBT;UKT-8;LULUS;aktif;aktif;aktif;;3,46;3,42;;;3,44;44;69,1;83,3;72,5;76,2;;;;;0
+E1E125012;I MADE MERTA SANTIKA;La Ode Muhammad Bahtiar Aksara, S.T., M.T.;2025;L;Kab. Buton Tengah;SMM;UKT-8;LULUS;aktif;aktif;aktif;;3,42;3,02;;;3,20;44;70,6;80,9;78,6;68,6;;;;;0
+E1E125013;IDAYANA. S;Rizal Adi Saputra, S.T., M.Kom.;2025;P;Kab. Konawe;SNBT;UKT-7;LULUS;aktif;aktif;aktif;;3,90;3,92;;;3,91;44;80,4;81,4;83,7;85,9;;;;;0
+E1E125014;LAODE SYAHRUL MAGHFIRO;Isnawaty, S.Si., MT.;2025;L;Kab. Muna;SNBT;UKT-8;LULUS;aktif;aktif;aktif;;3,72;3,79;;;3,75;44;79,6;85,9;90,9;79,1;;;;;0
+E1E125015;LEON CHRISTIAN;Rizal Adi Saputra, S.T., M.Kom.;2025;L;Kab. Kolaka Utara;SNBP;UKT-8;LULUS;aktif;aktif;aktif;;3,85;3,50;;;3,66;44;87,2;89,9;93,5;89,8;;;;;0
+E1E125016;LUTFI RAHMAN AL - FAYED;Adha Mashur Sajiah, M.Eng.;2025;L;Kab. Kolaka;SNBT;UKT-2;LULUS;aktif;aktif;aktif;;3,84;3,69;;;3,76;44;81,2;93,0;79,5;80,1;;;;;0
+E1E125017;MAHARANI PRITA ANANSARI;Bambang Pramono, S.Si., M.T;2025;P;Kab. Konawe Kepulauan;SNBP;UKT-2;LULUS;aktif;aktif;aktif;;3,87;3,82;;;3,85;44;93,4;85,2;78,4;88,0;;;;;0
+E1E125018;MOCH. RAYZHAN ABSAR ALWANIE;Rizal Adi Saputra, S.T., M.Kom.;2025;L;Kab. Konawe Kepulauan;SNBP;UKT-8;LULUS;aktif;aktif;aktif;;3,44;3,25;;;3,34;44;73,8;79,6;68,2;73,6;;;;;0
+E1E125019;MUH. ARSYAF NAWIR;Muh. Yamin, ST., M.Eng.;2025;L;Kab. Kolaka Timur;SMM;UKT-5;LULUS;aktif;aktif;aktif;;3,38;3,04;;;3,20;44;70,4;70,6;68,5;75,7;;;;;0
+E1E125020;MUHAMMAD ASSJUL SUBHI;Jumadil Nangi, S.Kom., M.Kom.;2025;L;Kab. Buton Tengah;SNBP;UKT-8;LULUS;aktif;aktif;aktif;;3,68;3,84;;;3,77;44;78,0;84,9;88,7;81,0;;;;;0
+E1E125021;MUHAMMAD FISHABILLAH;Dr. Ir. Muhammad Ihsan Sarita, M.Kom.;2025;L;Kab. Muna;SNBT;UKT-6;LULUS;aktif;aktif;aktif;;3,22;2,96;;;3,08;44;68,5;87,2;68,6;69,5;;;;;0
+E1E125022;NABILA NAWA'AD RAMADHANI;Prof. Dr. Ir. La Ode Muhammad Golok Jaya, ST., MT.;2025;P;Kab. Buton;SNBT;UKT-8;LULUS;aktif;aktif;aktif;;3,78;3,81;;;3,80;44;80,1;85,0;81,6;90,2;;;;;0
+E1E125023;NAILAH NUR SALSABILA SALIM;Muhammad Irwan Syahib, S.T., M.Kom.;2025;P;Kab. Wakatobi;SNBP;UKT-6;TIDAK;aktif;aktif;aktif;;2,33;2,56;;;2,45;39;58,6;66,4;72,5;68,0;;;;;0
+E1E125024;NAYLA RIZQY DERMAWAN;Statiswaty, ST., MM.Si.;2025;P;Kab. Muna Barat;SNBT;UKT-5;LULUS;aktif;aktif;aktif;;3,94;3,92;;;3,93;44;92,3;88,2;81,2;87,4;;;;;0
+E1E125025;NUR RAHMA REZKI;Dr. Ir. Muhammad Ihsan Sarita, M.Kom.;2025;P;Kota Baubau;SMM;UKT-4;LULUS;aktif;aktif;aktif;;3,29;3,30;;;3,29;44;71,6;86,9;84,8;89,8;;;;;0
+E1E125026;SALSABILA;Prof. Dr. Ir. La Ode Muhammad Golok Jaya, ST., MT.;2025;P;Kab. Buton Tengah;SNBT;UKT-4;LULUS;aktif;aktif;aktif;;3,65;3,25;;;3,43;44;85,4;74,6;75,8;84,4;;;;;0
+E1E125027;SRI MULANDARI;Jumadil Nangi, S.Kom., M.Kom.;2025;P;Kab. Buton;SNBT;UKT-8;LULUS;aktif;aktif;aktif;;3,63;3,60;;;3,61;44;80,1;75,1;84,2;86,2;;;;;0
+E1E125028;VICKYA HERIANA SAPUTRI;Muh. Yamin, ST., M.Eng.;2025;P;Kab. Bombana;SNBP;UKT-8;LULUS;aktif;aktif;aktif;;3,50;3,61;;;3,56;44;77,8;93,3;84,6;87,2;;;;;0
+E1E125029;YULIAH RIFKA;RYAN RINALDI HADISTIO, S.Kom., M.Kom.;2025;P;Kab. Buton Tengah;SNBP;UKT-1;LULUS;aktif;aktif;aktif;;3,87;3,75;;;3,80;44;91,4;87,5;86,7;80,5;;;;;0
+E1E125030;YUSRIL MUHAMMAD;La Ode Muhammad Bahtiar Aksara, S.T., M.T.;2025;L;Kab. Kolaka Timur;SNBT;UKT-2;TIDAK;aktif;aktif;aktif;;2,54;2,71;;;2,63;44;56,4;76,9;78,3;76,9;;;;;0
+E1E125031;ADITYA RIZKY RAMADHAN;L.M. Fid Aksara, S.Kom., M.Kom.;2025;L;Kab. Kolaka Utara;SMM;UKT-8;TIDAK;aktif;aktif;aktif;;2,35;2,01;;;2,16;35;71,6;74,8;66,8;58,9;;;;;0
+E1E125032;AHMAT LANDFRAN;Prof. Dr. Ir. La Ode Muhammad Golok Jaya, ST., MT.;2025;L;Kab. Konawe Selatan;SNBT;UKT-2;TIDAK;aktif;aktif;aktif;;2,22;1,96;;;2,08;35;66,6;64,0;67,0;61,4;;;;;0
+E1E125033;ANDI MUH. ARFAN SAID;Sutardi, S.Kom., M.T;2025;L;Kab. Konawe Utara;SNBT;UKT-3;TIDAK;aktif;aktif;aktif;;3,52;3,45;;;3,49;44;73,3;91,4;83,2;77,3;;;;;0
+E1E125034;ANNISA ALIMMUNIRAH;Dr. Ir. Muhammad Ihsan Sarita, M.Kom.;2025;P;Kab. Buton Tengah;SNBP;UKT-1;LULUS;aktif;aktif;aktif;;3,82;3,83;;;3,82;44;77,5;88,3;90,9;86,3;;;;;0
+E1E125035;AYU RATIH SUPUTRI;Rizal Adi Saputra, S.T., M.Kom.;2025;P;Kab. Muna;SNBP;UKT-3;TIDAK;aktif;aktif;aktif;;2,37;2,44;;;2,41;39;71,2;73,2;64,1;69,0;;;;;0
+E1E125036;AZKA ARIA PUTRA;Rizal Adi Saputra, S.T., M.Kom.;2025;L;Kota Baubau;SMM;UKT-1;LULUS;aktif;aktif;aktif;;3,61;3,24;;;3,41;44;78,8;82,8;79,4;84,2;;;;;0
+E1E125037;BADRAN NAWWAAR RUMUDALE;Sutardi, S.Kom., M.T;2025;L;Kab. Buton Utara;SMM;UKT-8;LULUS;aktif;aktif;aktif;;2,80;2,84;;;2,82;44;68,5;74,4;66,8;76,4;;;;;0
+E1E125038;BERLAND TONGAPA;Asa Hari Wibowo;2025;L;Kab. Konawe;SNBT;UKT-7;LULUS;aktif;aktif;aktif;;3,90;4,00;;;3,95;44;80,9;80,7;96,0;93,0;;;;;0
+E1E125039;DWI AZIZAH NUR'ABIDAH;L.M. Fid Aksara, S.Kom., M.Kom.;2025;P;Kab. Kolaka Utara;SNBT;UKT-1;LULUS;aktif;aktif;aktif;;2,69;2,54;;;2,61;40;54,9;64,9;67,1;60,5;;;;;0
+E1E125040;ENDRICO GLENO DELO;Rizal Adi Saputra, S.T., M.Kom.;2025;L;Kab. Konawe Kepulauan;SNBP;UKT-2;LULUS;aktif;aktif;aktif;;3,62;3,25;;;3,42;44;71,5;86,9;78,3;73,2;;;;;0
+E1E125041;FILSA SALSABILAH;Isnawaty, S.Si., MT.;2025;P;Kab. Kolaka Utara;SNBT;UKT-6;LULUS;aktif;aktif;aktif;;3,66;3,63;;;3,64;44;80,1;87,8;90,3;93,8;;;;;0
+E1E125042;HIKMAT HIDAYAT;La Ode Muhammad Bahtiar Aksara, S.T., M.T.;2025;L;Kab. Muna;SNBT;UKT-7;LULUS;aktif;aktif;aktif;;3,00;2,64;;;2,80;44;70,8;63,2;69,1;55,3;;;;;0
+E1E125043;HILBRAN SAFAR DEYASKA;Muhammad Irwan Syahib, S.T., M.Kom.;2025;L;Kab. Buton Utara;SMM;UKT-8;LULUS;aktif;aktif;aktif;;3,18;2,96;;;3,06;44;68,9;70,5;78,8;64,1;;;;;0
+E1E125044;ISKANDAR ZACFARON;Rizal Adi Saputra, S.T., M.Kom.;2025;L;Kota Baubau;SMM;UKT-6;TIDAK;aktif;aktif;aktif;;3,06;2,99;;;3,02;42;55,4;79,2;78,3;62,1;;;;;0
+E1E125045;ISMA AYU;Prof. Dr. Ir. La Ode Muhammad Golok Jaya, ST., MT.;2025;P;Kab. Muna Barat;SMM;UKT-3;LULUS;aktif;aktif;aktif;;3,62;3,62;;;3,62;44;67,0;80,0;85,7;82,1;;;;;0
+E1E125046;KHASANUL FAJRI;Jumadil Nangi, S.Kom., M.Kom.;2025;L;Kab. Konawe;SMM;UKT-5;TIDAK;aktif;aktif;cuti;;3,08;2,74;;;2,89;44;71,0;89,4;72,2;65,8;;;;;0
+E1E125047;LA ODE ABDUL KADIR RAMBEGA;Isnawaty, S.Si., MT.;2025;L;Kab. Konawe Utara;SNBT;UKT-7;LULUS;aktif;aktif;aktif;;3,72;3,76;;;3,75;44;78,4;79,1;77,0;78,8;;;;;0
+E1E125048;LA ODE AGUS SYAIFULLAH;L.M. Fid Aksara, S.Kom., M.Kom.;2025;L;Kab. Kolaka Utara;SNBP;UKT-8;LULUS;aktif;aktif;aktif;;3,55;3,69;;;3,63;44;73,1;91,7;92,2;82,4;;;;;0
+E1E125049;LA ODE ERLAN AL AZHAM ARE;Bambang Pramono, S.Si., M.T;2025;L;Kota Kendari;SMM;UKT-1;LULUS;aktif;aktif;aktif;;3,47;3,68;;;3,58;44;75,3;89,9;84,7;90,7;;;;;0
+E1E125050;LA ODE MUHAMMAD FAATHIR ASSHADIQ;Muhammad Irwan Syahib, S.T., M.Kom.;2025;L;Kab. Konawe Kepulauan;SNBP;UKT-4;LULUS;aktif;aktif;aktif;;3,58;3,13;;;3,34;44;84,9;84,7;78,8;77,9;;;;;0
+E1E125051;LANGID GILANG RAMADHAN ODE;Asa Hari Wibowo;2025;L;Kab. Buton;SNBT;UKT-7;LULUS;aktif;aktif;aktif;;3,65;3,64;;;3,65;44;83,3;88,9;91,1;85,0;;;;;0
+E1E125052;LAODE MUHAMMAD SYAHRIL;Bambang Pramono, S.Si., M.T;2025;L;Kota Kendari;SMM;UKT-6;LULUS;aktif;aktif;aktif;;3,18;3,35;;;3,28;44;70,8;76,9;81,3;75,5;;;;;0
+E1E125053;MARIO CHRISTIAN CHOUKROSIMON;Muh. Yamin, ST., M.Eng.;2025;L;Kab. Buton Utara;SMM;UKT-8;TIDAK;aktif;aktif;aktif;;2,90;2,98;;;2,94;44;62,2;67,4;73,5;60,8;;;;;0
+E1E125054;MUH NABIL;Jumadil Nangi, S.Kom., M.Kom.;2025;L;Kota Baubau;SNBT;UKT-5;LULUS;aktif;aktif;aktif;;3,46;3,33;;;3,39;44;68,2;78,4;69,5;88,7;;;;;0
+E1E125055;MUH. ASHIF AL BANNA;Sutardi, S.Kom., M.T;2025;L;Kab. Muna;SNBP;UKT-3;LULUS;aktif;aktif;aktif;;3,16;3,27;;;3,22;44;72,2;64,9;75,7;74,5;;;;;0
+E1E125056;MUH. FAHRI FAIRUZ RAMADHAN;Statiswaty, ST., MM.Si.;2025;L;Kab. Konawe;SNBT;UKT-5;TIDAK;aktif;aktif;aktif;;3,24;3,41;;;3,33;44;68,8;88,6;84,9;79,8;;;;;0
+E1E125057;MUH. FARREL PRASETYA RASIT;RYAN RINALDI HADISTIO, S.Kom., M.Kom.;2025;L;Kab. Konawe Kepulauan;SMM;UKT-3;TIDAK;cuti;aktif;aktif;;;3,45;;;3,45;24;;;72,4;86,4;;;;;0
+E1E125058;MUH. FATHAN RAMADHAN;RYAN RINALDI HADISTIO, S.Kom., M.Kom.;2025;L;Kab. Wakatobi;SNBT;UKT-7;LULUS;aktif;aktif;aktif;;4,00;3,91;;;3,95;44;93,3;93,4;88,8;94,4;;;;;0
+E1E125059;MUHAMMAD HILAL ANDRIAN;Isnawaty, S.Si., MT.;2025;L;Kab. Kolaka;SMM;UKT-3;LULUS;aktif;aktif;aktif;;3,44;3,19;;;3,30;44;73,3;84,4;61,7;81,6;;;;;0
+E1E125060;MUNABILA;Muh. Yamin, ST., M.Eng.;2025;P;Kab. Muna Barat;SNBT;UKT-7;LULUS;aktif;aktif;aktif;;3,58;3,59;;;3,59;44;75,3;80,4;81,1;76,7;;;;;0
+E1E125061;NUR AISYAH;La Ode Muhammad Bahtiar Aksara, S.T., M.T.;2025;P;Kab. Konawe;SNBP;UKT-5;LULUS;aktif;aktif;aktif;;3,67;3,72;;;3,69;44;84,1;91,3;82,6;90,7;;;;;0
+E1E125062;OSKAR DWIYANA;Statiswaty, ST., MM.Si.;2025;L;Kab. Konawe Utara;SNBP;UKT-5;LULUS;aktif;aktif;aktif;;3,92;3,63;;;3,77;44;85,2;91,6;89,6;90,4;;;;;0
+E1E125063;PURWANTI RETHOB RUMLEAN;Muhammad Irwan Syahib, S.T., M.Kom.;2025;P;Kota Kendari;SNBT;UKT-3;LULUS;aktif;aktif;aktif;;3,36;3,27;;;3,31;44;58,0;88,8;74,3;88,6;;;;;0
+E1E125064;RAMLAN AHMADDAUN;Dr. Ir. Muhammad Ihsan Sarita, M.Kom.;2025;L;Kab. Muna Barat;SMM;UKT-7;LULUS;aktif;aktif;aktif;;2,22;2,34;;;2,28;34;54,6;67,0;71,1;59,9;;;;;0
+E1E125065;REVA AUREL AMANDA;Statiswaty, ST., MM.Si.;2025;P;Kab. Konawe Kepulauan;SMM;UKT-4;LULUS;aktif;aktif;aktif;;3,59;3,21;;;3,38;44;71,4;76,7;69,6;74,0;;;;;0
+E1E125066;ROIHAN FAJRUR RAMADHAN;Jumadil Nangi, S.Kom., M.Kom.;2025;L;Kab. Muna;SNBP;UKT-8;TIDAK;aktif;aktif;aktif;;2,76;2,33;;;2,53;41;67,7;60,2;52,5;63,5;;;;;0
+E1E125067;SASKIA MASITA;Bambang Pramono, S.Si., M.T;2025;P;Kab. Wakatobi;SMM;UKT-7;LULUS;aktif;aktif;aktif;;3,33;3,15;;;3,23;44;70,7;68,2;65,7;61,6;;;;;0
+E1E125068;TEGAR ADIYATMA NUGRAHA SANTOSO;La Ode Muhammad Bahtiar Aksara, S.T., M.T.;2025;L;Kab. Buton Tengah;SNBT;UKT-1;LULUS;aktif;aktif;aktif;;2,90;3,25;;;3,09;44;69,5;73,7;86,8;73,4;;;;;0
+E1E125069;WA ODE KHAIRATUN;Bambang Pramono, S.Si., M.T;2025;P;Kab. Konawe;SMM;UKT-6;LULUS;aktif;aktif;aktif;;2,55;2,46;;;2,50;39;64,6;51,3;59,5;61,8;;;;;0
+E1E125070;ADINDA RIZKY WULANDARI;Isnawaty, S.Si., MT.;2025;P;Kab. Kolaka;SNBP;UKT-3;LULUS;aktif;aktif;aktif;;3,27;2,70;;;2,95;44;71,2;68,1;58,4;57,6;;;;;0
+E1E125071;AHMAD FAREL AL HUSEN;L.M. Fid Aksara, S.Kom., M.Kom.;2025;L;Kab. Kolaka Utara;SNBP;UKT-8;LULUS;aktif;aktif;aktif;;3,92;3,92;;;3,92;44;86,4;87,1;85,4;84,3;;;;;0
+E1E125072;ARCHADIUS LERIAN PEDOR;Muh. Yamin, ST., M.Eng.;2025;L;Kab. Kolaka Utara;SNBP;UKT-3;TIDAK;aktif;aktif;aktif;;3,85;3,80;;;3,83;44;86,2;95,2;95,2;89,3;;;;;0
+E1E125073;ARIEF DWI YANUAR;Statiswaty, ST., MM.Si.;2025;L;Kab. Kolaka;SNBT;UKT-1;LULUS;aktif;aktif;aktif;;3,56;3,27;;;3,40;44;70,1;88,8;70,5;68,3;;;;;0
+E1E125074;FADIL TRI AUGUSTA;Asa Hari Wibowo;2025;L;Kab. Buton Utara;SMM;UKT-2;LULUS;aktif;aktif;aktif;;4,00;3,72;;;3,85;44;91,7;94,8;82,0;89,1;;;;;0
+E1E125075;FARDAN;Adha Mashur Sajiah, M.Eng.;2025;L;Kab. Buton Utara;SNBT;UKT-1;LULUS;aktif;aktif;aktif;;3,41;3,44;;;3,43;44;76,2;83,6;79,1;84,8;;;;;0
+E1E125076;IBNUZABILSUDIRO;Rizal Adi Saputra, S.T., M.Kom.;2025;L;Kab. Konawe Utara;SNBT;UKT-6;LULUS;aktif;aktif;aktif;;2,62;2,95;;;2,80;44;58,4;59,8;74,9;70,0;;;;;0
+E1E125077;IRDINA ZAAFARANI;L.M. Fid Aksara, S.Kom., M.Kom.;2025;P;Kab. Konawe Selatan;SNBT;UKT-8;TIDAK;aktif;aktif;aktif;;3,22;3,41;;;3,33;44;76,8;74,6;65,0;86,7;;;;;0
+E1E125078;KEISYA ZALWA AZZAHRA;Jumadil Nangi, S.Kom., M.Kom.;2025;P;Kab. Buton Selatan;SMM;UKT-1;LULUS;aktif;aktif;aktif;;3,90;3,90;;;3,90;44;91,3;93,5;94,7;82,1;;;;;0
+E1E125079;LAODE USMAN RASSYA RIANTA;Sutardi, S.Kom., M.T;2025;L;Kota Baubau;SNBT;UKT-5;TIDAK;aktif;aktif;aktif;;1,95;2,08;;;2,02;34;52,6;55,5;56,1;60,3;;;;;0
+E1E125080;MAISY PUTRI SYAHRANI SARANANI;Statiswaty, ST., MM.Si.;2025;P;Kab. Kolaka Utara;SNBT;UKT-8;LULUS;aktif;aktif;aktif;;3,97;3,76;;;3,86;44;87,3;93,5;85,2;77,1;;;;;0
+E1E125081;MAWAR AGUSTINA;Adha Mashur Sajiah, M.Eng.;2025;P;Kota Kendari;SNBP;UKT-4;LULUS;aktif;aktif;aktif;;3,74;3,85;;;3,80;44;82,5;91,5;81,9;90,6;;;;;0
+E1E125082;MUH. ALFARIL ANUGRAH LATORUMO;Asa Hari Wibowo;2025;L;Kab. Konawe Kepulauan;SNBT;UKT-8;LULUS;aktif;aktif;aktif;;3,14;2,98;;;3,05;44;56,5;81,6;68,1;64,3;;;;;0
+E1E125083;MUH.ZAYYAN;Dr. Ir. Muhammad Ihsan Sarita, M.Kom.;2025;L;Kab. Wakatobi;SNBP;UKT-4;LULUS;aktif;aktif;aktif;;3,01;2,76;;;2,88;37;74,0;89,9;79,6;82,7;;;;;0
+E1E125084;MUHAMMAD ADE SAPUTRA RIZAL;Adha Mashur Sajiah, M.Eng.;2025;L;Kab. Wakatobi;SNBT;UKT-5;LULUS;aktif;aktif;aktif;;3,80;3,82;;;3,81;44;79,9;92,3;90,9;77,7;;;;;0
+E1E125085;MUHAMMAD AKBAR AL BADAWI;RYAN RINALDI HADISTIO, S.Kom., M.Kom.;2025;L;Kab. Kolaka;SMM;UKT-7;LULUS;aktif;aktif;aktif;;3,38;2,75;;;3,03;44;74,4;79,5;72,3;67,6;;;;;0
+E1E125086;MUHAMMAD ALFIN;Muh. Yamin, ST., M.Eng.;2025;L;Kab. Konawe Selatan;SNBT;UKT-7;TIDAK;aktif;aktif;aktif;;3,24;3,28;;;3,26;44;81,4;81,1;80,5;83,7;;;;;0
+E1E125087;MUHAMMAD ALI SHANJAYA;Isnawaty, S.Si., MT.;2025;L;Kota Kendari;SMM;UKT-3;LULUS;aktif;aktif;aktif;;3,62;3,75;;;3,69;44;73,6;79,9;89,5;89,7;;;;;0
+E1E125088;MUHAMMAD RIFKY SAFAAT SIDARIMA;La Ode Muhammad Bahtiar Aksara, S.T., M.T.;2025;L;Kab. Buton Tengah;SNBT;UKT-6;LULUS;aktif;aktif;aktif;;3,97;3,79;;;3,87;44;86,3;86,8;91,2;91,7;;;;;0
+E1E125089;MUHAMMAD SULTAN MAFTUH RAMADHAN;RYAN RINALDI HADISTIO, S.Kom., M.Kom.;2025;L;Kab. Kolaka Timur;SNBT;UKT-7;TIDAK;aktif;aktif;aktif;;3,01;2,99;;;3,00;44;76,5;83,7;80,3;67,4;;;;;0
+E1E125090;NANDIRA KANZA ALIKA RAMDANI;Rizal Adi Saputra, S.T., M.Kom.;2025;P;Kab. Wakatobi;SMM;UKT-6;LULUS;aktif;aktif;aktif;;3,50;3,64;;;3,58;44;79,8;81,0;86,3;89,8;;;;;0
+E1E125091;NILSA KIRANIYA NURMI ZALUNA LATUANDA;Muhammad Irwan Syahib, S.T., M.Kom.;2025;P;Kab. Bombana;SNBT;UKT-3;LULUS;aktif;aktif;aktif;;4,00;3,96;;;3,98;44;94,5;92,2;93,5;84,7;;;;;0
+E1E125092;NINDI DWIANI;Bambang Pramono, S.Si., M.T;2025;P;Kota Baubau;SNBP;UKT-4;LULUS;aktif;aktif;aktif;;3,92;3,94;;;3,93;44;92,0;94,0;95,1;91,6;;;;;0
+E1E125093;NURUL AULIA RAMADHANI;Adha Mashur Sajiah, M.Eng.;2025;P;Kota Kendari;SNBT;UKT-3;TIDAK;aktif;aktif;aktif;;3,78;3,85;;;3,82;44;83,7;91,3;91,1;91,1;;;;;0
+E1E125094;NURUL CAHYANISA PUTRI;Muh. Yamin, ST., M.Eng.;2025;P;Kab. Konawe Utara;SMM;UKT-7;LULUS;aktif;aktif;aktif;;3,51;3,53;;;3,52;44;82,5;68,7;94,0;85,3;;;;;0
+E1E125095;NURUL MULYA AZAHRA;RYAN RINALDI HADISTIO, S.Kom., M.Kom.;2025;P;Kab. Konawe;SMM;UKT-1;LULUS;aktif;aktif;aktif;;3,44;3,30;;;3,37;44;64,6;81,7;87,3;67,5;;;;;0
+E1E125096;OLIVIA ODE MUPAHIR;Adha Mashur Sajiah, M.Eng.;2025;P;Kab. Konawe;SNBT;UKT-8;LULUS;aktif;aktif;aktif;;3,62;3,80;;;3,72;44;78,2;94,2;92,0;91,6;;;;;0
+E1E125097;PUTRI AISYIAH WAHYUNI;Asa Hari Wibowo;2025;P;Kab. Kolaka;SNBT;UKT-7;TIDAK;aktif;aktif;aktif;;3,43;3,71;;;3,58;44;71,8;86,8;87,1;89,4;;;;;0
+E1E125098;La Ode Muhammad Raditya Fardhan;Jumadil Nangi, S.Kom., M.Kom.;2025;L;Kab. Kolaka;SNBP;UKT-8;LULUS;aktif;aktif;aktif;;3,42;3,25;;;3,33;44;73,4;70,3;70,9;71,3;;;;;0
+E1E125099;RUSTANG;Muh. Yamin, ST., M.Eng.;2025;L;Kab. Buton Utara;SNBP;UKT-7;LULUS;aktif;aktif;aktif;;3,85;3,45;;;3,64;44;88,1;92,5;74,2;90,2;;;;;0
+E1E125100;SARA NABILA PUTRI SAHLIN;La Ode Muhammad Bahtiar Aksara, S.T., M.T.;2025;P;Kab. Muna;SNBT;UKT-8;TIDAK;aktif;aktif;cuti;;3,79;3,60;;;3,69;44;76,5;85,6;86,5;85,3;;;;;0
+E1E125101;SHEYLA RAHMANIAR;Dr. Ir. Muhammad Ihsan Sarita, M.Kom.;2025;P;Kota Kendari;SMM;UKT-2;LULUS;aktif;aktif;aktif;;3,38;3,42;;;3,40;44;78,2;74,1;85,2;71,8;;;;;0
+E1E125102;SUCI AGISTA RAMADANI LUBIS;La Ode Muhammad Bahtiar Aksara, S.T., M.T.;2025;P;Kab. Bombana;SMM;UKT-7;LULUS;aktif;aktif;aktif;;2,57;2,86;;;2,73;41;60,7;74,1;68,2;78,8;;;;;0
+E1E125103;TISYA AMIRAH RAISYA;Adha Mashur Sajiah, M.Eng.;2025;P;Kota Kendari;SMM;UKT-1;TIDAK;aktif;aktif;aktif;;3,73;3,74;;;3,74;44;89,6;93,6;92,9;88,8;;;;;0
+E1E125104;YASNI REZKY FITRI AZHARA;Muhammad Irwan Syahib, S.T., M.Kom.;2025;P;Kab. Muna Barat;SNBT;UKT-4;LULUS;aktif;aktif;aktif;;2,96;2,90;;;2,93;44;68,9;74,2;75,5;72,0;;;;;0
+E1E125105;ZAHRA KIRANA;Bambang Pramono, S.Si., M.T;2025;P;Kab. Wakatobi;SMM;UKT-6;LULUS;aktif;aktif;aktif;;3,87;3,75;;;3,80;44;81,6;90,9;85,8;84,9;;;;;0
+E1E126001;ABDUL FATAN;Isnawaty, S.Si., MT.;2026;L;Kab. Konawe;SMM;UKT-7;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126002;FAJAR HIDAYAT;L.M. Fid Aksara, S.Kom., M.Kom.;2026;L;Kab. Konawe;SNBP;UKT-6;TIDAK;aktif;;;;;;;;;;;;;;;;;;
+E1E126003;ALRAHMAT ZULKARNAEN HAMBALI;Statiswaty, ST., MM.Si.;2026;L;Kota Baubau;SNBP;UKT-8;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126004;ANDI REVA ANGGINI;Sutardi, S.Kom., M.T;2026;P;Kab. Muna;SNBP;UKT-3;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126005;ARMIN;Asa Hari Wibowo;2026;L;Kab. Buton Selatan;SNBT;UKT-8;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126006;ASMA NURLISA;Prof. Dr. Ir. La Ode Muhammad Golok Jaya, ST., MT.;2026;P;Kab. Bombana;SNBT;UKT-7;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126007;CINTA ASTI WULANDARI;Dr. Ir. Muhammad Ihsan Sarita, M.Kom.;2026;P;Kab. Muna Barat;SNBT;UKT-7;TIDAK;cuti;;;;;;;;;;;;;;;;;;
+E1E126008;EKA DINAR SAFITRI;Bambang Pramono, S.Si., M.T;2026;P;Kota Baubau;SNBP;UKT-1;TIDAK;aktif;;;;;;;;;;;;;;;;;;
+E1E126009;ISNIATAMI KHAERATUN HISANUN T. ALWANY;Jumadil Nangi, S.Kom., M.Kom.;2026;P;Kab. Buton Selatan;SMM;UKT-6;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126010;LA ODE MUH. FAJHRULLAH;La Ode Muhammad Bahtiar Aksara, S.T., M.T.;2026;L;Kota Kendari;SNBP;UKT-1;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126011;LA ODE MUHAMAD VAREL;Muh. Yamin, ST., M.Eng.;2026;L;Kab. Wakatobi;SNBT;UKT-1;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126012;LIDYA ADITYA HAMID;Rizal Adi Saputra, S.T., M.Kom.;2026;P;Kab. Buton Utara;SMM;UKT-3;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126013;MUHAMAD PRAYOGA;Muhammad Irwan Syahib, S.T., M.Kom.;2026;L;Kab. Buton Selatan;SNBT;UKT-1;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126014;MUHAMAD YUSUF;RYAN RINALDI HADISTIO, S.Kom., M.Kom.;2026;L;Kab. Buton Selatan;SMM;UKT-2;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126015;MUHAMMAD FITRA DARMAWAN ABID DALI;Isnawaty, S.Si., MT.;2026;L;Kab. Buton Selatan;SNBP;UKT-5;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126016;MUHAMMAD SIGIT;L.M. Fid Aksara, S.Kom., M.Kom.;2026;L;Kab. Buton Selatan;SNBP;UKT-2;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126017;NABILA HURIYAH GINA;Statiswaty, ST., MM.Si.;2026;P;Kota Kendari;SNBP;UKT-8;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126018;NAJIYATUN KHARIMA;Sutardi, S.Kom., M.T;2026;P;Kab. Muna;SNBT;UKT-3;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126019;NANI ANGRAENY;Asa Hari Wibowo;2026;P;Kab. Kolaka;SNBT;UKT-3;TIDAK;aktif;;;;;;;;;;;;;;;;;;
+E1E126020;NUR JUMMEI RAHMAH;Prof. Dr. Ir. La Ode Muhammad Golok Jaya, ST., MT.;2026;P;Kab. Buton Selatan;SMM;UKT-7;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126021;NUR WAHID;Dr. Ir. Muhammad Ihsan Sarita, M.Kom.;2026;L;Kab. Kolaka Timur;SNBP;UKT-5;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126022;ROSMAYASARI;Bambang Pramono, S.Si., M.T;2026;P;Kab. Buton Tengah;SMM;UKT-2;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126023;SHENDY APRILIA;Jumadil Nangi, S.Kom., M.Kom.;2026;P;Kab. Konawe Utara;SNBT;UKT-4;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126024;SRI DHUHAQIARA SALSABILA;Muhammad Irwan Syahib, S.T., M.Kom.;2026;P;Kab. Konawe Utara;SMM;UKT-2;TIDAK;aktif;;;;;;;;;;;;;;;;;;
+E1E126025;SUMAYYAH RAHMI SAFITRA;La Ode Muhammad Bahtiar Aksara, S.T., M.T.;2026;P;Kab. Wakatobi;SNBT;UKT-7;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126026;SUTAN AL WAHAB;Muh. Yamin, ST., M.Eng.;2026;L;Kab. Konawe Kepulauan;SNBT;UKT-5;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126027;UNING RIANI;RYAN RINALDI HADISTIO, S.Kom., M.Kom.;2026;P;Kab. Kolaka Timur;SMM;UKT-4;TIDAK;aktif;;;;;;;;;;;;;;;;;;
+E1E126028;VELA ISLAMIYAH;La Ode Muhammad Bahtiar Aksara, S.T., M.T.;2026;P;Kab. Kolaka Timur;SNBT;UKT-5;TIDAK;aktif;;;;;;;;;;;;;;;;;;
+E1E126029;WA ODE SITTI QAYUM;L.M. Fid Aksara, S.Kom., M.Kom.;2026;P;Kab. Buton Utara;SNBT;UKT-8;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126030;WA SINTA;Statiswaty, ST., MM.Si.;2026;P;Kab. Kolaka Timur;SNBT;UKT-3;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126031;ABYAZ OBAMA LAODE HUTAGALUNG;Sutardi, S.Kom., M.T;2026;L;Kab. Muna;SNBP;UKT-1;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126032;ADLI ROFIADI HASRI;Asa Hari Wibowo;2026;L;Kab. Buton Utara;SMM;UKT-3;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126033;AFNIZA;Adha Mashur Sajiah, M.Eng.;2026;P;Kab. Konawe Selatan;SMM;UKT-4;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126034;AHMAD GANDI ALINSKY;Bambang Pramono, S.Si., M.T;2026;L;Kab. Konawe Kepulauan;SNBT;UKT-4;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126035;AHMAD SUKARNO;Jumadil Nangi, S.Kom., M.Kom.;2026;L;Kab. Buton Tengah;SNBT;UKT-2;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126036;ALVIN BINTANG PRAWIRA;Rizal Adi Saputra, S.T., M.Kom.;2026;L;Kab. Kolaka Utara;SMM;UKT-4;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126037;AMIRULLAH PRANA JAYA ARUZI;Muhammad Irwan Syahib, S.T., M.Kom.;2026;L;Kab. Buton;SMM;UKT-4;TIDAK;aktif;;;;;;;;;;;;;;;;;;
+E1E126038;ANANDA NAURA ATIQAH;La Ode Muhammad Bahtiar Aksara, S.T., M.T.;2026;P;Kab. Muna;SNBP;UKT-7;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126039;ANDHIKA RAHMANI HARZA;Muh. Yamin, ST., M.Eng.;2026;L;Kab. Buton;SNBP;UKT-3;TIDAK;aktif;;;;;;;;;;;;;;;;;;
+E1E126040;AQIL IHRAM ZAIN;Dr. Ir. Muhammad Ihsan Sarita, M.Kom.;2026;L;Kab. Konawe;SNBT;UKT-3;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126041;'ASHIM HAIDAR FIRISI;RYAN RINALDI HADISTIO, S.Kom., M.Kom.;2026;L;Kab. Kolaka;SNBP;UKT-2;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126042;CHELSY RAHMALIA;RYAN RINALDI HADISTIO, S.Kom., M.Kom.;2026;P;Kab. Buton Tengah;SMM;UKT-4;TIDAK;aktif;;;;;;;;;;;;;;;;;;
+E1E126043;DAFFA MEIANDA PUTRI;Isnawaty, S.Si., MT.;2026;P;Kab. Muna Barat;SNBT;UKT-8;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126044;ELFANNI DWI JANNESFIKA;Isnawaty, S.Si., MT.;2026;P;Kab. Buton Utara;SNBP;UKT-5;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126045;FARIZ NAZWAN MAENGKOM;Rizal Adi Saputra, S.T., M.Kom.;2026;L;Kab. Konawe;SNBT;UKT-3;TIDAK;aktif;;;;;;;;;;;;;;;;;;
+E1E126046;FATHAN NAFAZ ABIDIN;Rizal Adi Saputra, S.T., M.Kom.;2026;L;Kab. Kolaka Timur;SNBT;UKT-2;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126047;GIBRAN AKBAR SUPU;L.M. Fid Aksara, S.Kom., M.Kom.;2026;L;Kab. Muna;SMM;UKT-1;TIDAK;aktif;;;;;;;;;;;;;;;;;;
+E1E126048;IMELDA SARTIKA DEWI;L.M. Fid Aksara, S.Kom., M.Kom.;2026;P;Kab. Bombana;SNBP;UKT-3;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126049;LA ODE MUHAMMAD BANYU AL MUNADJAT SYARIFUDDIN;Sutardi, S.Kom., M.T;2026;L;Kota Kendari;SNBP;UKT-3;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126050;M. NAUFAL SIDDIQ;Sutardi, S.Kom., M.T;2026;L;Kab. Buton;SNBT;UKT-5;TIDAK;aktif;;;;;;;;;;;;;;;;;;
+E1E126051;MARWAN ZAKIR;Statiswaty, ST., MM.Si.;2026;L;Kab. Muna Barat;SNBT;UKT-8;TIDAK;aktif;;;;;;;;;;;;;;;;;;
+E1E126052;MEILANI YULIARDI;Statiswaty, ST., MM.Si.;2026;P;Kab. Kolaka;SNBP;UKT-2;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126053;MUFID SAHBAN WALY;Asa Hari Wibowo;2026;L;Kab. Konawe Kepulauan;SNBT;UKT-4;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126054;MUH. AFGANSYAH DESTIANDANU PUTRA;Rizal Adi Saputra, S.T., M.Kom.;2026;L;Kab. Bombana;SMM;UKT-7;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126055;MUH. DZAKI CESARYO SOFANA;Asa Hari Wibowo;2026;L;Kab. Kolaka Timur;SMM;UKT-8;TIDAK;aktif;;;;;;;;;;;;;;;;;;
+E1E126056;MUH. FACHRY PRATAMA RAMLI;Bambang Pramono, S.Si., M.T;2026;L;Kab. Kolaka Timur;SMM;UKT-2;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126057;MUH.NAHARADIL;Bambang Pramono, S.Si., M.T;2026;L;Kab. Buton Selatan;SMM;UKT-4;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126058;MUHAMMAD AL ARSY QALBU;Prof. Dr. Ir. La Ode Muhammad Golok Jaya, ST., MT.;2026;L;Kab. Buton Tengah;SMM;UKT-1;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126059;MUHAMMAD AL DZIQRA;Prof. Dr. Ir. La Ode Muhammad Golok Jaya, ST., MT.;2026;L;Kab. Buton Utara;SNBT;UKT-8;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126060;RAHMA WULANDARI;Adha Mashur Sajiah, M.Eng.;2026;P;Kab. Konawe Selatan;SNBT;UKT-5;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126061;MUHAMMAD FADHIL AL SYAHMAD;Dr. Ir. Muhammad Ihsan Sarita, M.Kom.;2026;L;Kab. Konawe Kepulauan;SNBP;UKT-1;TIDAK;aktif;;;;;;;;;;;;;;;;;;
+E1E126062;MUHAMMAD FARREL RAHMAN ZAINUDDIN;Dr. Ir. Muhammad Ihsan Sarita, M.Kom.;2026;L;Kab. Buton Selatan;SMM;UKT-2;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126063;MUHAMMAD RESQI TAMBUNAN;Dr. Ir. Muhammad Ihsan Sarita, M.Kom.;2026;L;Kab. Muna;SNBP;UKT-7;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126064;NURLISA;La Ode Muhammad Bahtiar Aksara, S.T., M.T.;2026;P;Kab. Konawe Kepulauan;SNBP;UKT-5;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126065;SITI KHARINA ANAYA PUTRI;Isnawaty, S.Si., MT.;2026;P;Kab. Wakatobi;SNBP;UKT-7;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126066;SURYA;Jumadil Nangi, S.Kom., M.Kom.;2026;L;Kota Baubau;SNBT;UKT-3;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126067;TISYAH MAURIDHA TAMUSYA;Jumadil Nangi, S.Kom., M.Kom.;2026;P;Kab. Bombana;SNBT;UKT-2;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126068;TRI PUTRA ADITYA;Muhammad Irwan Syahib, S.T., M.Kom.;2026;L;Kab. Buton;SNBT;UKT-2;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126069;WA ODE ZULEYKA AZZAHRA;Rizal Adi Saputra, S.T., M.Kom.;2026;P;Kab. Wakatobi;SMM;UKT-4;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126070;ACHMAD FAUZAN FARREL PRATAMA;Muhammad Irwan Syahib, S.T., M.Kom.;2026;L;Kab. Muna Barat;SNBP;UKT-6;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126071;AGIET GEYSAR PARSA;Isnawaty, S.Si., MT.;2026;L;Kab. Bombana;SMM;UKT-5;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126072;ANANDA RAHMAYANTI;Muh. Yamin, ST., M.Eng.;2026;P;Kab. Wakatobi;SNBT;UKT-6;TIDAK;aktif;;;;;;;;;;;;;;;;;;
+E1E126073;ANDI HANIATUL MUJADDIDAH JUPRI;Muh. Yamin, ST., M.Eng.;2026;P;Kab. Konawe Utara;SNBP;UKT-5;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126074;DZALID DZUL FAHMI RAUF. A;L.M. Fid Aksara, S.Kom., M.Kom.;2026;L;Kab. Buton Utara;SNBP;UKT-8;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126075;ERLIN ARDITA;Sutardi, S.Kom., M.T;2026;P;Kab. Kolaka Utara;SNBT;UKT-2;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126076;HALIM CATUR HIKMAWAN;Statiswaty, ST., MM.Si.;2026;L;Kab. Muna Barat;SMM;UKT-3;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126077;IMAM AHMAD HIZKEIL;Asa Hari Wibowo;2026;L;Kab. Buton Selatan;SNBT;UKT-4;TIDAK;aktif;;;;;;;;;;;;;;;;;;
+E1E126078;KHAIRAN AKMAL ASRUDDIN;Adha Mashur Sajiah, M.Eng.;2026;L;Kab. Kolaka Timur;SMM;UKT-2;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126079;LA ODE MUHAMMAD FAHMI DWITAMA GANI;Prof. Dr. Ir. La Ode Muhammad Golok Jaya, ST., MT.;2026;L;Kab. Kolaka Timur;SNBT;UKT-4;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126080;LAODE ABDUL WAHHAB MAULANA;Adha Mashur Sajiah, M.Eng.;2026;L;Kab. Konawe Utara;SNBT;UKT-4;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126081;MEAUTY ANDINI;La Ode Muhammad Bahtiar Aksara, S.T., M.T.;2026;P;Kab. Konawe Kepulauan;SNBP;UKT-6;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126082;MOHAMMAD ABDURRAHMAN HANIF;Jumadil Nangi, S.Kom., M.Kom.;2026;L;Kab. Wakatobi;SNBT;UKT-2;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126083;MUH. RHEYHAN ANSYAR;RYAN RINALDI HADISTIO, S.Kom., M.Kom.;2026;L;Kab. Wakatobi;SMM;UKT-5;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126084;MUH. RIZKY REY SAPUTRA;Rizal Adi Saputra, S.T., M.Kom.;2026;L;Kab. Kolaka;SMM;UKT-8;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126085;MUHAMMAD MAGISTRA PRATAMA;Muhammad Irwan Syahib, S.T., M.Kom.;2026;L;Kab. Bombana;SNBT;UKT-1;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126086;MUHAMMAD SUFYAN TOSEPU;Isnawaty, S.Si., MT.;2026;L;Kab. Buton;SMM;UKT-6;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126087;MULKI PALAGUNA M.;Muh. Yamin, ST., M.Eng.;2026;L;Kab. Konawe Selatan;SNBP;UKT-7;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126088;QISTHI KHAIRINNISA;L.M. Fid Aksara, S.Kom., M.Kom.;2026;P;Kab. Kolaka;SNBP;UKT-2;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126089;REVAN AR RAZAK;Adha Mashur Sajiah, M.Eng.;2026;L;Kab. Kolaka Utara;SNBT;UKT-6;TIDAK;aktif;;;;;;;;;;;;;;;;;;
+E1E126090;RUN RAHMAT;Asa Hari Wibowo;2026;L;Kab. Konawe;SNBP;UKT-4;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126091;SITI NURUL SHAFIRA;Adha Mashur Sajiah, M.Eng.;2026;P;Kab. Buton;SMM;UKT-7;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126092;VARGA PRADIPTA;Prof. Dr. Ir. La Ode Muhammad Golok Jaya, ST., MT.;2026;L;Kab. Kolaka Utara;SMM;UKT-6;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126093;WAODE AISYAH AL MUNAJAD;Bambang Pramono, S.Si., M.T;2026;P;Kab. Kolaka Utara;SMM;UKT-2;TIDAK;aktif;;;;;;;;;;;;;;;;;;
+E1E126094;YAYAT NALTRIANSYAH EDU;Rizal Adi Saputra, S.T., M.Kom.;2026;L;Kab. Buton Tengah;SNBT;UKT-1;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126095;ZAHWA AWALIA PUTRI;RYAN RINALDI HADISTIO, S.Kom., M.Kom.;2026;P;Kota Kendari;SNBT;UKT-5;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126096;ILHAM SYAHPUTRA;;2026;L;Kab. Wakatobi;SNBP;UKT-2;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126097;INTAN MAHARANI;;2026;P;Kab. Muna;SNBT;UKT-2;LULUS;aktif;;;;;;;;;;;;;;;;;;
+E1E126098;REZA FIRDAUS PERMANA;;2026;L;Kab. Konawe Selatan;SNBT;UKT-3;LULUS;aktif;;;;;;;;;;;;;;;;;;
